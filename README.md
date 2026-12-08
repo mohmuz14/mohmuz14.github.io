@@ -1,6 +1,6 @@
 # mohmuz14.github.io
 
-Personal portfolio site for **Mohammed Muzeeb Shaik** — AI Engineer & GenAI Specialist.
+Personal portfolio site for **Mohammed Muzeeb Shaik** — Lead AI/ML Engineer & Forward Deployed Engineer.
 Static HTML/CSS/JS, published with GitHub Pages at <https://mohmuz14.github.io>.
 
 ## Layout
@@ -9,8 +9,8 @@ Static HTML/CSS/JS, published with GitHub Pages at <https://mohmuz14.github.io>.
 index.html            single-page site (hero, about, experience, education,
                       certifications, projects, skills, achievements, contact)
 projects/*.html       one detail page per project, opened in a VenoBox iframe
-assets/css/           style.css (site) and project.css (detail pages)
-assets/js/main.js     nav, filtering, counters, typed hero text
+assets/css/           portfolio.css (site) and project.css (detail pages)
+assets/js/portfolio.js nav, scrollspy, reveal, counters, typing, lightbox, contact form
 assets/img/           WebP imagery, grouped by section
 assets/vendor/        third-party libraries, pruned to what is actually loaded
 scripts/check_site.py pre-publish checks

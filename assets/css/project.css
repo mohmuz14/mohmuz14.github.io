@@ -1,7 +1,7 @@
 /* Project detail pages - rendered inside the VenoBox iframe */
 :root{
-  --bg:#010e1b; --panel:#09203a; --text:#eaf1f8; --muted:#b0bec5;
-  --accent:#12d640; --accent-dark:#1c7d32; --warn:#ffc107;
+  --bg:#070b14; --panel:#0f1729; --text:#e6edf6; --muted:#94a3b8;
+  --accent:#22c55e; --accent-dark:#166534; --warn:#ffc107;
 }
 *{box-sizing:border-box}
 body{
