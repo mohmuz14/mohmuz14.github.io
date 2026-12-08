@@ -111,9 +111,18 @@
       var endpoint = form.getAttribute('data-endpoint');
       if (!endpoint) {
         var body = 'From: ' + d.name + ' (' + d.email + ')\n\n' + d.message;
-        window.location.href = 'mailto:' + form.getAttribute('data-fallback-email') +
+        var to = form.getAttribute('data-fallback-email');
+        window.location.href = 'mailto:' + to +
           '?subject=' + encodeURIComponent(d.subject) + '&body=' + encodeURIComponent(body);
-        setStatus('Opening your email app…', 'ok');
+        setStatus('', 'ok');
+        status.innerHTML = 'Opening your email app with your message ready to send. ' +
+          'If nothing opens, email me at <a href="mailto:' + to + '">' + to + '</a> ' +
+          '<button type="button" class="cf-copy">Copy address</button>';
+        var copy = status.querySelector('.cf-copy');
+        copy.addEventListener('click', function () {
+          var done = function () { copy.textContent = 'Copied'; };
+          if (navigator.clipboard) navigator.clipboard.writeText(to).then(done, done); else done();
+        });
         return;
       }
       btn.disabled = true; setStatus('Sending…');

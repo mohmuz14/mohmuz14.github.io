@@ -572,3 +572,39 @@ section.page-first { padding-top: calc(var(--nav-h) + 64px); background: radial-
   .nav-links { bottom: auto; height: calc(100vh - var(--nav-h)); height: calc(100dvh - var(--nav-h)); overflow-y: auto; box-shadow: -20px 0 40px -20px rgba(0,0,0,.6); }
 }
 .feature-media img.dash-img, .mini-media img.dash-img { object-position: left top; }
+
+/* ---------- small-screen polish (from device audit) ---------- */
+.tag { font-size: .72rem; }
+@media (max-width: 640px) {
+  /* comfortable tap targets (>= 40px) */
+  .hero-meta a, .snap-head a, .job-org a, a.link, .foot-links a { min-height: 40px; display: inline-flex; align-items: center; }
+  .foot-links { gap: 0 16px; justify-content: center; }
+  .badge-card .verify { min-height: 40px; }
+}
+@media (max-width: 400px) {
+  .badge-grid { gap: 10px; }
+  .badge-card { padding: 18px 10px 16px; min-width: 0; }
+  .badge-card h4 { font-size: .88rem; }
+  .badge-card .verify { white-space: normal; font-size: .78rem; padding: 6px 10px; text-align: center; justify-content: center; }
+  .snap { padding: 20px 16px; min-width: 0; }
+  .glance::before { left: 66px; } .glance li { grid-template-columns: 66px 1fr; gap: 16px; } .glance li::before { left: 61px; }
+  .g-date { font-size: .76rem; }
+  .container { padding-left: 16px; padding-right: 16px; }
+}
+@media (max-width: 640px) {
+  /* phones: keep name and role above the fold */
+  .hero-visual { width: min(210px, 58%); }
+  .hero-photo { aspect-ratio: 1 / 1; border-radius: 24px; }
+  .hero-photo img { object-position: center 18%; }
+  .hero { padding-top: calc(var(--nav-h) + 20px); }
+}
+.cf-status a { color: #86efac; }
+.cf-copy { margin-left: 6px; padding: 6px 12px; min-height: 32px; border-radius: 8px; border: 1px solid var(--line-strong); background: transparent; color: var(--text); font: inherit; font-size: .82rem; cursor: pointer; }
+.cf-copy:hover { border-color: var(--accent); color: #86efac; }
+@media (max-width: 640px) { footer { padding-bottom: 88px; } }
+.row-head .btn { white-space: nowrap; flex-shrink: 0; }
+@media (min-width: 700px) and (max-width: 991px) {
+  .mini-grid { grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .mini-body { padding: 16px; }
+  .mini-body p { font-size: .86rem; }
+}
