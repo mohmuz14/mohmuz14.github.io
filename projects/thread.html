@@ -3,21 +3,58 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>THREAD &mdash; AI Registry &amp; Governance Platform | Mohammed Muzeeb Shaik</title>
-<meta name="description" content="THREAD: an AI registry and governance platform tracking 100+ AI use cases, used by CFO and CTO leadership.">
+<title>THREAD: AI Registry &amp; Governance Platform | Mohammed Muzeeb Shaik</title>
+<meta name="description" content="THREAD: an AI registry and governance platform tracking 100+ AI use cases, used by the CFO, CTO and 4+ teams to see agent usage and redirect AI spend.">
 <link rel="icon" type="image/png" href="../favicon.png">
 <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,600|Poppins:500,600" rel="stylesheet">
-<link href="../assets/css/project.css" rel="stylesheet">
+<link href="../assets/css/project.css?v=202612081556" rel="stylesheet">
 </head>
 <body>
-<div class="wrap">
-  <img class="hero" src="../assets/img/project/thread.webp" alt="THREAD &mdash; AI Registry &amp; Governance Platform" width="900" height="600" decoding="async">
-  <h1>THREAD &mdash; AI Registry &amp; Governance Platform</h1>
-  <p class="subtitle">Zensar Technologies &middot; Fortune 500 retail client</p>
+<div class="wrap wide">
+  <h1>THREAD: AI registry &amp; governance platform</h1>
+  <p class="subtitle">Zensar Technologies &middot; Fortune 500 retail client &middot; my role: architect and lead</p>
   <ul class="badges"><li>React / Vite</li><li>FastAPI</li><li>Cloud Run</li><li>BigQuery</li><li>Vertex AI Gemini</li></ul>
-  <section><h2>Problem</h2><p>AI use cases, agents and models were spreading across teams with no single view of what existed, what was being used, what it cost or what depended on what &mdash; making governance and spend decisions slow and guess-based.</p></section>
-  <section><h2>Approach</h2><ul class="body"><li>Architected THREAD, an AI registry and governance platform on React/Vite, FastAPI, Cloud Run, BigQuery and Vertex AI Gemini.</li><li>Built an agent dependency intelligence graph reconciling 1,000+ GCP AI assets across four lenses: registered, deployed, used and being built.</li><li>Added a central inventory, impact analysis and single-point-of-failure detection on top of the graph.</li></ul></section>
-  <section><h2>Results</h2><ul class="body"><li>Tracks 100+ AI use cases.</li><li>Used by 4+ teams and by the CFO and CTO to analyse agent usage and redirect AI spend, saving millions.</li></ul></section>
+  <p class="lede">One place to see every AI use case, agent and model in the enterprise: who owns it, where it runs, whether anyone uses it and what it costs. Leadership uses it to decide where AI budget goes next.</p>
+
+  <div class="stats">
+    <div><b>100+</b><span>AI use cases tracked</span></div>
+    <div><b>4+ teams</b><span>plus the CFO and CTO use it</span></div>
+    <div><b>1,000+</b><span>GCP AI assets linked via the dependency graph</span></div>
+    <div><b>Millions</b><span>in AI spend redirected</span></div>
+  </div>
+
+  <section><h2>Problem</h2>
+    <p>AI use cases, agents and models were spreading across teams with no single view of what existed, what was being used, what it cost or what depended on what. Governance and spend decisions were slow and based on guesswork.</p>
+  </section>
+
+  <section><h2>What THREAD does</h2>
+    <ul class="body">
+      <li><b>AI registry:</b> every use case, agent and model with its owner, business unit, lifecycle stage and run cost.</li>
+      <li><b>Adoption and spend:</b> usage joined to cloud billing in BigQuery, so low-adoption, high-cost assets stand out.</li>
+      <li><b>Dependency graph:</b> built on the <a href="agent-dependency-graph.html">agent dependency intelligence graph</a> for impact analysis and single-point-of-failure detection.</li>
+      <li><b>Governance:</b> ownership, approval status and responsible-AI checks recorded against each asset.</li>
+      <li><b>Gemini assistant:</b> Vertex AI Gemini answers questions about the portfolio in plain English.</li>
+    </ul>
+  </section>
+
+  <section><h2>Inside the product</h2>
+    <div class="shots dash">
+      <figure><a href="../assets/img/project/dashboards/thread-registry.webp" target="_blank" rel="noopener"><img src="../assets/img/project/dashboards/thread-registry.webp" alt="Portfolio overview (illustrative mock-up)" width="1400" height="760" loading="lazy"></a><figcaption><b>Portfolio overview</b>Use cases by stage, adoption and monthly cost, with low-usage assets flagged.</figcaption></figure>
+      <figure><a href="../assets/img/project/dashboards/thread-spend.webp" target="_blank" rel="noopener"><img src="../assets/img/project/dashboards/thread-spend.webp" alt="Spend &amp; adoption (illustrative mock-up)" width="1400" height="600" loading="lazy"></a><figcaption><b>Spend &amp; adoption</b>Monthly AI spend and weekly recommendations on what to retire, merge or scale.</figcaption></figure>
+    </div>
+    <p class="note">Illustrative mock-ups with sample data. The production UI and client data are internal and confidential.</p>
+  </section>
+
+  <section><h2>Results</h2>
+    <ul class="body">
+      <li>Tracks 100+ AI use cases in one registry.</li>
+      <li>Used by 4+ teams and by the CFO and CTO to analyse agent usage and redirect AI spend, saving millions.</li>
+    </ul>
+  </section>
+
+  <section><h2>My role</h2>
+    <p>Architected THREAD end to end on React/Vite, FastAPI, Cloud Run, BigQuery and Vertex AI Gemini, and led its delivery as part of my 5-member AI pod.</p>
+  </section>
 </div>
 </body>
 </html>

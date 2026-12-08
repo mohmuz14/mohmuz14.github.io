@@ -571,3 +571,4 @@ section.page-first { padding-top: calc(var(--nav-h) + 64px); background: radial-
   /* the nav's backdrop-filter makes it the containing block, so size the drawer explicitly */
   .nav-links { bottom: auto; height: calc(100vh - var(--nav-h)); height: calc(100dvh - var(--nav-h)); overflow-y: auto; box-shadow: -20px 0 40px -20px rgba(0,0,0,.6); }
 }
+.feature-media img.dash-img, .mini-media img.dash-img { object-position: left top; }

@@ -52,3 +52,4 @@ ul.body{padding-left:20px}
 .domains b{display:block;color:var(--text);font-size:.92rem;margin-bottom:3px}
 .note{font-size:.8rem;color:var(--muted);font-style:italic}
 @media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}.shots{grid-template-columns:1fr}.domains{grid-template-columns:1fr 1fr}}
+.shots.dash{grid-template-columns:1fr;gap:18px}
