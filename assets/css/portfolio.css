@@ -454,3 +454,11 @@ footer .container { padding-right: 72px; }
   .contact-panel .contact-card b { font-size: .88rem; word-break: normal; overflow-wrap: anywhere; }
   .cf-grid { grid-template-columns: 1fr; gap: 0; }
 }
+
+/* ---------- certifications summary strip ---------- */
+.cert-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 22px; max-width: 760px; }
+.cert-stats div { padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: rgba(34,197,94,.04); text-align: left; }
+.cert-stats b { display: block; font-family: var(--display); font-size: 1.5rem; font-weight: 800; color: #86efac; line-height: 1.1; }
+.cert-stats span { font-size: .8rem; color: var(--muted); }
+.cert-cta { margin-top: 18px; }
+@media (max-width: 640px) { .cert-stats { grid-template-columns: 1fr; gap: 8px; } .cert-stats div { display: flex; align-items: center; gap: 12px; padding: 10px 14px; } .cert-stats b { font-size: 1.2rem; min-width: 34px; } }
