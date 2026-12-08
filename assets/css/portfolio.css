@@ -411,3 +411,46 @@ footer .socials a:hover { border-color: var(--accent); color: #86efac; }
 @media (max-width: 640px) { .badge-card .badge-img { max-width: 130px; width: 100%; height: auto; } }
 .badge-card .verify { white-space: nowrap; }
 @media (max-width: 640px) { .badge-card { padding: 18px 10px 16px; } .badge-card .verify { font-size: .74rem; padding: 5px 10px; } .badge-card h4 { font-size: .9rem; } }
+
+/* video teaser on a featured card */
+a.feature-media { display: block; text-decoration: none; }
+.play-badge {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 2;
+  display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 999px;
+  background: rgba(7, 11, 20, .85); border: 1px solid rgba(34,197,94,.6); color: #bbf7d0;
+  font-weight: 600; font-size: .92rem; backdrop-filter: blur(6px); transition: transform .25s ease, background .25s ease;
+}
+.play-badge i { font-size: 1.5rem; color: var(--accent); }
+a.feature-media:hover .play-badge { transform: translate(-50%, -50%) scale(1.06); background: rgba(7, 11, 20, .95); }
+
+/* ---------- contact: two equal panels, buttons on one baseline ---------- */
+.contact-grid { align-items: stretch; }
+.contact-panel, .contact-form { padding: 28px; display: flex; flex-direction: column; height: 100%; }
+.contact-panel h3, .contact-form h3 { font-size: 1.15rem; margin: 0 0 18px; }
+.contact-panel .contact-cards { display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px; }
+.contact-panel .contact-card { padding: 12px 14px; background: rgba(255,255,255,.02); border-radius: 12px; box-shadow: none; transform: none; }
+.contact-panel .contact-card i { width: 40px; height: 40px; flex-basis: 40px; font-size: 1.25rem; }
+.panel-btn { margin-top: auto; width: 100%; justify-content: center; }
+.contact-form .cf-grow { flex: 1 1 auto; display: flex; flex-direction: column; margin-bottom: 20px; }
+.contact-form .cf-grow textarea { flex: 1 1 auto; min-height: 120px; resize: vertical; }
+.cf-status { margin-top: 0; min-height: 0; }
+.cf-status:not(:empty) { margin-top: 12px; }
+
+/* ---------- hero contact row: keep on one line on desktop ---------- */
+.hero-meta { gap: 12px 18px; font-size: .86rem; }
+.hero-meta i { font-size: 1.05rem; }
+/* keep back-to-top clear of footer social icons */
+footer .container { padding-right: 72px; }
+@media (max-width: 640px) { footer .container { padding-right: 16px; padding-bottom: 56px; justify-content: center; text-align: center; } }
+
+/* ---------- baseline alignment inside card rows ---------- */
+.badge-card h4 { flex: 1 1 auto; display: flex; align-items: flex-start; justify-content: center; }
+.badge-card .issuer { margin-top: 2px; }
+.edu-body .grade { margin-top: auto; }
+.ach p { margin-bottom: 0; }
+@media (max-width: 640px) {
+  .contact-panel, .contact-form { padding: 20px; }
+  .contact-panel .contact-card { padding: 10px 12px; gap: 12px; }
+  .contact-panel .contact-card b { font-size: .88rem; word-break: normal; overflow-wrap: anywhere; }
+  .cf-grid { grid-template-columns: 1fr; gap: 0; }
+}

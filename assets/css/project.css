@@ -24,3 +24,31 @@ ul.body{padding-left:20px}
 .todo{border:1px dashed var(--warn);background:rgba(255,193,7,.07);color:var(--warn);
   border-radius:8px;padding:12px 16px;font-style:italic;font-size:.9rem}
 @media(max-width:600px){.wrap{padding:20px 16px 40px}h1{font-size:1.45rem}.hero{height:150px}}
+
+/* ---- rich case study (TransitPilot) ---- */
+.wrap.wide{max-width:1000px}
+.lede{color:#cbd5e1;font-size:1.05rem;margin:0 0 22px}
+.video{position:relative;border-radius:12px;overflow:hidden;border:1px solid rgba(148,163,184,.22);background:#000;margin:0 0 10px}
+.video video{display:block;width:100%;height:auto}
+.caption{color:var(--muted);font-size:.82rem;margin:0 0 30px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 30px}
+.stats div{background:var(--panel);border:1px solid rgba(34,197,94,.25);border-radius:12px;padding:14px 16px}
+.stats b{display:block;font-family:"Poppins",sans-serif;font-size:1.3rem;color:#86efac;line-height:1.15}
+.stats span{font-size:.78rem;color:var(--muted)}
+.agents{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.agents li{background:var(--panel);border:1px solid rgba(148,163,184,.18);border-radius:10px;padding:12px 14px;margin:0;font-size:.9rem}
+.agents li b{display:block;color:var(--text);font-family:"Poppins",sans-serif;font-size:.92rem;margin-bottom:2px}
+.agents li.human{border-color:rgba(251,191,36,.5)}
+.agents li.human b{color:#fbbf24}
+.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.shots figure{margin:0;background:var(--panel);border:1px solid rgba(148,163,184,.18);border-radius:10px;overflow:hidden}
+.shots a{display:block;overflow:hidden}
+.shots img{display:block;width:100%;height:auto;transition:transform .4s ease}
+.shots a:hover img{transform:scale(1.03)}
+.shots figcaption{padding:10px 12px;font-size:.82rem;color:var(--muted)}
+.shots figcaption b{color:var(--text);display:block;font-size:.88rem}
+.domains{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.domains div{background:var(--panel);border:1px solid rgba(148,163,184,.18);border-radius:10px;padding:12px 14px;font-size:.86rem;color:var(--muted)}
+.domains b{display:block;color:var(--text);font-size:.92rem;margin-bottom:3px}
+.note{font-size:.8rem;color:var(--muted);font-style:italic}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}.shots{grid-template-columns:1fr}.domains{grid-template-columns:1fr 1fr}}

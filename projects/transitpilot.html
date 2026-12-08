@@ -3,21 +3,101 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TransitPilot &mdash; Supply-Chain Copilot | Mohammed Muzeeb Shaik</title>
-<meta name="description" content="TransitPilot: a 6-agent LangGraph supply-chain copilot with human approval, built at the ZenSpark hackathon.">
+<title>TransitPilot: AI Supply-Chain Decision Intelligence | Mohammed Muzeeb Shaik</title>
+<meta name="description" content="TransitPilot: six AI agents and a human approval gate that detect global shipping disruptions, quantify downstream inventory and margin exposure, and recommend margin-optimal re-routing. Built on Zensar AgentMesh and LangGraph.">
 <link rel="icon" type="image/png" href="../favicon.png">
 <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,600|Poppins:500,600" rel="stylesheet">
 <link href="../assets/css/project.css" rel="stylesheet">
 </head>
 <body>
-<div class="wrap">
-  <img class="hero" src="../assets/img/project/transitpilot.webp" alt="TransitPilot &mdash; Supply-Chain Copilot" width="900" height="600" decoding="async">
-  <h1>TransitPilot &mdash; Supply-Chain Copilot</h1>
-  <p class="subtitle">ZenSpark hackathon &middot; co-built</p>
-  <ul class="badges"><li>LangGraph</li><li>AgentMesh</li><li>Human-in-the-Loop</li><li>Multi-Agent</li></ul>
-  <section><h2>Problem</h2><p>When a port closes, supply-chain planners must re-route shipments and weigh cost against margin under time pressure, across many disconnected signals.</p></section>
-  <section><h2>Approach</h2><p>Co-built a 6-agent LangGraph copilot on AgentMesh in which specialist agents analyse the disruption and propose a plan, with a human approval step before anything is committed.</p></section>
-  <section><h2>Results</h2><p>In a simulated port closure the copilot priced a <strong>$109K plan that protected $405K of margin</strong>, at roughly <strong>$0.001 per run</strong>.</p></section>
+<div class="wrap wide">
+  <h1>TransitPilot: AI supply-chain decision intelligence</h1>
+  <p class="subtitle">Zensar ZenSpark hackathon &middot; co-built &middot; my role: Tech Specialist</p>
+  <ul class="badges"><li>LangGraph</li><li>Zensar AgentMesh</li><li>6 agents + human gate</li><li>Python</li><li>PostgreSQL / PostGIS</li><li>Vector playbook search</li></ul>
+  <p class="lede">Six AI agents and one human approval gate that watch global disruptions, work out which shipments, distribution centres and shelves are exposed, rank re-routing options by net profit, and leave the final call with the supply planner.</p>
+
+  <div class="video">
+    <video controls preload="metadata" playsinline poster="../assets/img/project/transitpilot/control-tower.webp">
+      <source src="../assets/media/transitpilot-demo.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="../assets/media/transitpilot-demo.mp4">Download the demo</a>.
+    </video>
+  </div>
+  <p class="caption">Product walkthrough (7 min, narrated): from a port closure to an approved, margin-positive mitigation plan.</p>
+
+  <div class="stats">
+    <div><b>$249,938</b><span>revenue at risk found in the demo scenario</span></div>
+    <div><b>+$48,391</b><span>expected net profit of the recommended plan</span></div>
+    <div><b>34 / 180</b><span>shipments affected / SKU stockouts forecast</span></div>
+    <div><b>~$0.001</b><span>cost per run</span></div>
+  </div>
+
+  <section><h2>Problem</h2>
+    <p>Supply planners usually hear about a port closure or storm after inventory is already at risk. Hazard alerts, container positions, DC buffers and store sales sit in separate systems, so correlating them by hand takes days while fast-moving SKUs fall below a week of cover. Emergency air freight then gets booked without checking whether it is worth the margin, or whether there is cargo capacity at all.</p>
+  </section>
+
+  <section><h2>How it works</h2>
+    <ol class="agents">
+      <li><b>1. Plan agent</b>Interprets the disruption and sets scope, e.g. a 2-day port shutdown.</li>
+      <li><b>2. Signal agent</b>Validates live port news, weather, earthquake and congestion feeds.</li>
+      <li><b>3. Exposure agent</b>Finds the affected shipments, vendors and lanes.</li>
+      <li><b>4. Impact agent</b>Computes stock runway, stockout dates and revenue at risk.</li>
+      <li><b>5. Mitigation agent</b>Ranks sea, air, rail, road and sister-DC options by net profit.</li>
+      <li><b>6. Comms agent</b>Drafts carrier, supplier and buyer updates; never sends them automatically.</li>
+      <li class="human"><b>7. Human approval</b>An unconditional pause: a named approver authorises, with a written justification.</li>
+    </ol>
+  </section>
+
+  <section><h2>Design principles</h2>
+    <ul class="body">
+      <li><strong>Deterministic math, AI reasoning.</strong> Python computes every stockout date, weight limit and dollar figure. The LLMs validate signals, explain trade-offs and draft communications; they never do the arithmetic.</li>
+      <li><strong>Margin-first rules.</strong> Never spend $18K on air freight to save $8K of margin, and respect real cargo caps such as 5,000 kg per airport.</li>
+      <li><strong>Grounded output.</strong> A fact-check gate verifies every figure in a narrative against live data before it is shown.</li>
+      <li><strong>Level-1 autonomy.</strong> Agents propose, people decide, with duty separation between planners and approvers and an immutable audit trail.</li>
+      <li><strong>Operable in production.</strong> Per-agent kill switches, data-freshness checks, backtests against past disruptions, and latency and cost telemetry.</li>
+    </ul>
+  </section>
+
+  <section><h2>Inside the product</h2>
+    <div class="shots">
+      <figure><a href="../assets/img/project/transitpilot/map-network.webp" target="_blank" rel="noopener"><img src="../assets/img/project/transitpilot/map-network.webp" alt="TransitPilot: Maya's 4-DC retail network" width="1280" height="740" loading="lazy"></a><figcaption><b>Maya's 4-DC retail network</b>Origin ports, 4 distribution centres, 60 stores, 300 SKUs</figcaption></figure>
+      <figure><a href="../assets/img/project/transitpilot/control-tower.webp" target="_blank" rel="noopener"><img src="../assets/img/project/transitpilot/control-tower.webp" alt="TransitPilot: Control tower" width="1280" height="740" loading="lazy"></a><figcaption><b>Control tower</b>Live KPIs and the connected disruption chain, signal to outcome</figcaption></figure>
+      <figure><a href="../assets/img/project/transitpilot/live-hazard-map.webp" target="_blank" rel="noopener"><img src="../assets/img/project/transitpilot/live-hazard-map.webp" alt="TransitPilot: Live hazard map" width="1280" height="740" loading="lazy"></a><figcaption><b>Live hazard map</b>Weather, earthquakes, news and port hazards against shipments in progress</figcaption></figure>
+      <figure><a href="../assets/img/project/transitpilot/dependency-graph.webp" target="_blank" rel="noopener"><img src="../assets/img/project/transitpilot/dependency-graph.webp" alt="TransitPilot: 5-hop dependency graph" width="1280" height="740" loading="lazy"></a><figcaption><b>5-hop dependency graph</b>Hazard &rarr; port &rarr; supplier &rarr; DC &rarr; category, with blast radius</figcaption></figure>
+      <figure><a href="../assets/img/project/transitpilot/six-agent-workflow.webp" target="_blank" rel="noopener"><img src="../assets/img/project/transitpilot/six-agent-workflow.webp" alt="TransitPilot: Six-agent decision intelligence" width="1280" height="740" loading="lazy"></a><figcaption><b>Six-agent decision intelligence</b>Each agent's step, reasoning and status, with an AI summary</figcaption></figure>
+      <figure><a href="../assets/img/project/transitpilot/route-comparison.webp" target="_blank" rel="noopener"><img src="../assets/img/project/transitpilot/route-comparison.webp" alt="TransitPilot: Route comparison" width="1280" height="740" loading="lazy"></a><figcaption><b>Route comparison</b>Sea, air, rail, road and sister-DC options ranked by net profit</figcaption></figure>
+      <figure><a href="../assets/img/project/transitpilot/human-approval.webp" target="_blank" rel="noopener"><img src="../assets/img/project/transitpilot/human-approval.webp" alt="TransitPilot: Human approval gate" width="1280" height="740" loading="lazy"></a><figcaption><b>Human approval gate</b>Nothing is booked or sent until a named approver signs off</figcaption></figure>
+      <figure><a href="../assets/img/project/transitpilot/mate-copilot.webp" target="_blank" rel="noopener"><img src="../assets/img/project/transitpilot/mate-copilot.webp" alt="TransitPilot: Mate, the conversational copilot" width="1280" height="740" loading="lazy"></a><figcaption><b>Mate, the conversational copilot</b>Fact-checked, multi-turn Q&amp;A from any screen</figcaption></figure>
+      <figure><a href="../assets/img/project/transitpilot/responsible-ai.webp" target="_blank" rel="noopener"><img src="../assets/img/project/transitpilot/responsible-ai.webp" alt="TransitPilot: Responsible AI guardrails" width="1280" height="740" loading="lazy"></a><figcaption><b>Responsible AI guardrails</b>Approval gates and claim checks, tested and logged</figcaption></figure>
+      <figure><a href="../assets/img/project/transitpilot/slide-deterministic-core.webp" target="_blank" rel="noopener"><img src="../assets/img/project/transitpilot/slide-deterministic-core.webp" alt="TransitPilot: Deterministic finance core" width="1400" height="788" loading="lazy"></a><figcaption><b>Deterministic finance core</b>Python does every number; AI explains the trade-offs</figcaption></figure>
+      <figure><a href="../assets/img/project/transitpilot/slide-roi-ledger.webp" target="_blank" rel="noopener"><img src="../assets/img/project/transitpilot/slide-roi-ledger.webp" alt="TransitPilot: Outcome tracking &amp; decision ledger" width="1400" height="788" loading="lazy"></a><figcaption><b>Outcome tracking &amp; decision ledger</b>Forecast vs. actual savings, stock runway, alternate sourcing</figcaption></figure>
+      <figure><a href="../assets/img/project/transitpilot/slide-erp-governance.webp" target="_blank" rel="noopener"><img src="../assets/img/project/transitpilot/slide-erp-governance.webp" alt="TransitPilot: ERP connectivity &amp; governance" width="1400" height="788" loading="lazy"></a><figcaption><b>ERP connectivity &amp; governance</b>SAP, Oracle and NetSuite feeds; kill switches and cost telemetry</figcaption></figure>
+    </div>
+  </section>
+
+  <section><h2>Where it applies</h2>
+    <p>The demo follows a retail network, but the pattern fits any business that moves goods through ports, lanes and warehouses: detect a disruption, trace it to the inventory and customers it affects, price the alternatives, and route the decision to a person. It is designed to plug into existing order, shipment and stock feeds from SAP, Oracle and NetSuite.</p>
+    <div class="domains">
+      <div><b>Retail &amp; e-commerce</b>Protect shelf availability and peak-season stock.</div>
+      <div><b>Manufacturing</b>Keep inbound components flowing and avoid line stoppages.</div>
+      <div><b>CPG &amp; FMCG</b>Rebalance stock across DCs before promotions slip.</div>
+      <div><b>Automotive</b>Re-route critical parts around port and lane closures.</div>
+      <div><b>Pharma &amp; healthcare</b>Prioritise time-critical, high-value shipments.</div>
+      <div><b>3PL &amp; logistics</b>Give customers proactive, costed recovery plans.</div>
+    </div>
+  </section>
+
+  <section><h2>Results</h2>
+    <ul class="body">
+      <li>In the demo scenario, a 2-day port closure surfaced <strong>$249,938 of revenue at risk</strong> across 34 shipments and 180 forecast stockouts. The recommended <strong>$31,344</strong> mitigation produced <strong>+$48,391</strong> of expected net profit.</li>
+      <li>In a separate simulated port closure, TransitPilot priced a <strong>$109K plan that protected $405K of margin</strong> at about <strong>$0.001 per run</strong>.</li>
+      <li>Outcome tracking compares forecast savings with actual spend: a <strong>1.9&times; measured return</strong> in the closed-loop demo ($570,597 protected, $275,170 net gain).</li>
+    </ul>
+    <p class="note">Figures come from the hackathon demo data and simulations.</p>
+  </section>
+
+  <section><h2>My role</h2>
+    <p>Tech Specialist on a four-person team with a mentor, a solution architect and a senior developer. Together we designed and built TransitPilot end to end on Zensar's AgentMesh and LangGraph, from the agent workflow to the control-tower UI.</p>
+  </section>
 </div>
 </body>
 </html>
