@@ -53,3 +53,6 @@ ul.body{padding-left:20px}
 .note{font-size:.8rem;color:var(--muted);font-style:italic}
 @media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}.shots{grid-template-columns:1fr}.domains{grid-template-columns:1fr 1fr}}
 .shots.dash{grid-template-columns:1fr;gap:18px}
+/* dashboard header images: show the whole view instead of a 220px crop */
+.hero[src*="/dashboards/"]{height:auto;aspect-ratio:16/9;object-fit:cover;object-position:left top;border:1px solid rgba(148,163,184,.18)}
+@media(max-width:600px){.hero[src*="/dashboards/"]{height:auto}}
