@@ -3,3 +3,5 @@ Allow: /
 
 # Keep the CV out of search indexes (it carries personal contact details)
 Disallow: /assets/cv/
+
+Sitemap: https://mohmuz14.github.io/sitemap.xml

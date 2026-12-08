@@ -6,11 +6,17 @@ Static HTML/CSS/JS, published with GitHub Pages at <https://mohmuz14.github.io>.
 ## Layout
 
 ```
-index.html            single-page site (hero, about, experience, education,
-                      certifications, projects, skills, achievements, contact)
+index.html            home: hero, explore tiles, featured work, career and badges
+about.html            about, achievements, education
+experience.html       career timeline
+projects.html         featured and other projects
+certifications.html   Credly badges, certificates and awards
+skills.html           toolkit
+contact.html          contact details and form
+sitemap.xml           page list for search engines
 projects/*.html       one detail page per project, opened in a VenoBox iframe
 assets/css/           portfolio.css (site) and project.css (detail pages)
-assets/js/portfolio.js nav, scrollspy, reveal, counters, typing, lightbox, contact form
+assets/js/portfolio.js nav, reveal, counters, typing, lightbox, contact form
 assets/img/           WebP imagery, grouped by section
 assets/vendor/        third-party libraries, pruned to what is actually loaded
 scripts/check_site.py pre-publish checks

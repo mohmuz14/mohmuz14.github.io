@@ -79,35 +79,33 @@
   </script>
 </head>
 
-<body>
+<body id="top">
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5BB8W2X" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-  <!-- ================= NAV ================= -->
   <nav class="site-nav" id="siteNav" aria-label="Primary">
     <div class="container">
-      <a href="#top" class="brand" aria-label="Mohammed Muzeeb Shaik, home">
+      <a href="index.html" class="brand" aria-label="Mohammed Muzeeb Shaik, home">
         <span class="brand-mark">MS</span>
         <span>Mohammed Muzeeb Shaik<small>Lead AI/ML Engineer</small></span>
       </a>
       <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu"><i class="bx bx-menu"></i></button>
       <ul class="nav-links" id="navMenu">
-        <li><a href="#about">About</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#certifications">Certifications</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="certifications.html">Certifications</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="contact.html">Contact</a></li>
         <li><a href="assets/cv/Mohammed-Muzeeb-Shaik-CV.pdf" class="nav-cta" download><i class="bx bx-download"></i> Resume</a></li>
       </ul>
     </div>
   </nav>
 
   <main id="main">
-  <!-- ================= HERO ================= -->
-  <header class="hero" id="top">
+  <header class="hero" id="hero">
     <div class="container">
       <div class="hero-grid">
         <div>
@@ -120,7 +118,7 @@
             <strong>human-in-the-loop multi-agent systems</strong> with LangGraph, MCP and GraphRAG on GCP, Azure and AWS.
           </p>
           <div class="hero-cta">
-            <a href="#projects" class="btn btn-primary"><i class="bx bx-grid-alt"></i> View my work</a>
+            <a href="projects.html" class="btn btn-primary"><i class="bx bx-grid-alt"></i> View my work</a>
             <a href="assets/cv/Mohammed-Muzeeb-Shaik-CV.pdf" class="btn btn-ghost" download><i class="bx bx-download"></i> Download resume</a>
           </div>
           <div class="hero-meta">
@@ -156,480 +154,87 @@
     </div>
   </header>
 
-  <!-- ================= ABOUT ================= -->
-  <section id="about" class="alt">
+  <section id="explore" class="alt">
     <div class="container">
       <div class="section-head reveal">
-        <span class="eyebrow">About</span>
-        <h2>Engineer first, forward-deployed by choice</h2>
+        <span class="eyebrow">Explore</span>
+        <h2>Pick where to start</h2>
+        <p>Each page goes deep on one part of my work.</p>
       </div>
-      <div class="about-grid">
-        <div class="about-text reveal">
-          <p><strong>I'm a Lead AI/ML Engineer with 7+ years across enterprise software and production GenAI.</strong>
-            At Zensar I lead a 5-member AI pod delivering 4+ AI solutions for a Fortune 500 retail client. I own the
-            solution design, the delivery, and keeping stakeholders aligned from the first PoC to production.</p>
-          <p>My flagship work is <strong>THREAD</strong>, an AI registry and governance platform that tracks 100+ AI use cases.
-            The CFO, the CTO and 4+ teams use it to see how agents are used and to redirect AI spend. Underneath it sits an
-            <strong>agent dependency graph</strong> that reconciles 1,000+ GCP AI assets.</p>
-          <p>I build <strong>human-in-the-loop multi-agent systems</strong> with LangGraph, Google ADK, MCP and GraphRAG, and
-            I measure them: <strong>99% document-extraction accuracy</strong>, <strong>96% chatbot accuracy</strong>, with LLM
-            tracing and evaluation through Arize Phoenix, Prometheus and Grafana. Before AI, I spent six years as a software
-            engineer at Aurigo, which is why I care about CI/CD, reliability and cost as much as model quality.</p>
+      <div class="explore-grid">
+        <a class="card tile reveal" href="experience.html"><i class="bx bx-briefcase-alt-2"></i><h3>Experience</h3><p>7+ years across Zensar, AirAsia Ikhlas, Aurigo and DXC Technology.</p><span class="tile-go">View timeline <i class="bx bx-right-arrow-alt"></i></span></a>
+        <a class="card tile reveal" href="projects.html"><i class="bx bx-grid-alt"></i><h3>Projects</h3><p>5 production AI systems and 8 data-science projects, with case studies and a demo video.</p><span class="tile-go">See the work <i class="bx bx-right-arrow-alt"></i></span></a>
+        <a class="card tile reveal" href="certifications.html"><i class="bx bx-badge-check"></i><h3>Certifications</h3><p>5+ verified badges from Anthropic, AWS, Google Cloud and Microsoft.</p><span class="tile-go">Verify on Credly <i class="bx bx-right-arrow-alt"></i></span></a>
+        <a class="card tile reveal" href="skills.html"><i class="bx bx-chip"></i><h3>Skills</h3><p>Agents, RAG, LLMOps and cloud: the stack I use in production.</p><span class="tile-go">View toolkit <i class="bx bx-right-arrow-alt"></i></span></a>
+        <a class="card tile reveal" href="about.html"><i class="bx bx-user"></i><h3>About</h3><p>How I work, the awards I've won and where I studied.</p><span class="tile-go">Read more <i class="bx bx-right-arrow-alt"></i></span></a>
+        <a class="card tile reveal" href="contact.html"><i class="bx bx-envelope"></i><h3>Contact</h3><p>Open to Lead AI/ML, Forward Deployed Engineer and GenAI architecture roles.</p><span class="tile-go">Get in touch <i class="bx bx-right-arrow-alt"></i></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="featured">
+    <div class="container">
+      <div class="section-head reveal row-head">
+        <div>
+          <span class="eyebrow">Featured work</span>
+          <h2>Built for production, used by leadership</h2>
         </div>
-        <aside class="card facts reveal">
-          <h3>Quick facts</h3>
-          <dl>
-            <dt><i class="bx bx-briefcase"></i> Role</dt><dd>Lead AI/ML Engineer</dd>
-            <dt><i class="bx bx-buildings"></i> Company</dt><dd>Zensar Technologies</dd>
-            <dt><i class="bx bx-map"></i> Based in</dt><dd>Bangalore, India</dd>
-            <dt><i class="bx bxs-graduation"></i> Education</dt><dd>MSc Data Science, University of Malaya &middot; 3.98 / 4.0</dd>
-            <dt><i class="bx bx-cloud"></i> Clouds</dt><dd>GCP &middot; Azure &middot; AWS</dd>
-            <dt><i class="bx bx-badge-check"></i> Certified</dt><dd><a href="https://www.credly.com/users/mohammed-muzeeb-shaik">5+ verified certifications on Credly</a></dd>
-            <dt><i class="bx bx-envelope"></i> Email</dt><dd><a href="mailto:mohmuzsha786@gmail.com">mohmuzsha786@gmail.com</a></dd>
-          </dl>
-          <a href="assets/cv/Mohammed-Muzeeb-Shaik-CV.pdf" class="btn btn-primary" download><i class="bx bx-download"></i> Download resume (PDF)</a>
-        </aside>
+        <a class="btn btn-ghost" href="projects.html">All projects <i class="bx bx-right-arrow-alt"></i></a>
       </div>
-
-      <div class="competencies">
-        <div class="card comp reveal"><i class="bx bx-bot"></i><h4>Multi-Agent Systems</h4><p>LangGraph, CrewAI and Google ADK agents with human approval steps.</p></div>
-        <div class="card comp reveal"><i class="bx bx-plug"></i><h4>MCP &amp; Tool Use</h4><p>Model Context Protocol servers and function calling for real enterprise actions.</p></div>
-        <div class="card comp reveal"><i class="bx bx-git-repo-forked"></i><h4>GraphRAG &amp; Retrieval</h4><p>Neo4j knowledge graphs, hybrid RAG, Text2SQL and Text2Cypher.</p></div>
-        <div class="card comp reveal"><i class="bx bx-file-find"></i><h4>Document Intelligence</h4><p>OCR, LLM structured extraction and rule-based validation at scale.</p></div>
-        <div class="card comp reveal"><i class="bx bx-shield-quarter"></i><h4>AI Governance</h4><p>Registries, guardrails, responsible AI and spend visibility for leadership.</p></div>
-        <div class="card comp reveal"><i class="bx bx-line-chart"></i><h4>LLMOps &amp; Evaluation</h4><p>Tracing, evals and monitoring with Arize Phoenix, Prometheus and Grafana.</p></div>
-        <div class="card comp reveal"><i class="bx bx-cloud"></i><h4>Cloud AI</h4><p>Vertex AI, BigQuery and Cloud Run; Azure OpenAI; AWS GenAI services.</p></div>
-        <div class="card comp reveal"><i class="bx bx-code-alt"></i><h4>Full-Stack Delivery</h4><p>FastAPI back ends with React and Next.js front ends, shipped through CI/CD.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= EXPERIENCE ================= -->
-  <section id="experience">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">Experience</span>
-        <h2>Where I've shipped</h2>
-        <p>Seven years from enterprise software engineering to leading production GenAI delivery.</p>
-      </div>
-
-      <div class="timeline">
-        <article class="card job reveal">
-          <div class="job-head">
-            <div>
-              <h3 class="job-title">Lead AI/ML Engineer</h3>
-              <div class="job-org"><a href="https://www.zensar.com/">Zensar Technologies</a><span><i class="bx bx-map"></i> Bangalore, India</span></div>
-            </div>
-            <span class="job-date">Jan 2026 – Present</span>
-          </div>
-          <div class="job-kpis">
-            <div class="kpi"><b>5</b><span>engineers in my AI pod</span></div>
-            <div class="kpi"><b>100+</b><span>AI use cases in THREAD</span></div>
-            <div class="kpi"><b>1,000+</b><span>GCP AI assets reconciled</span></div>
-            <div class="kpi"><b>99%</b><span>accuracy on 10,000+ documents</span></div>
-          </div>
-          <ul>
-            <li><strong>Lead a 5-member AI pod</strong> delivering 4+ enterprise AI solutions for a Fortune 500 retail client, owning solution design, delivery and stakeholder alignment from PoC to production.</li>
-            <li><strong>Architected THREAD</strong>, an AI registry and governance platform (React/Vite, FastAPI, Cloud Run, BigQuery, Vertex AI Gemini) tracking <span class="m">100+ AI use cases</span>. Used by 4+ teams and the CFO and CTO to analyse agent usage and redirect AI spend, <span class="m">saving millions</span>.</li>
-            <li><strong>Built an agent dependency intelligence graph</strong> reconciling <span class="m">1,000+ GCP AI assets</span> across four lenses (registered, deployed, used, being built), enabling a central inventory, impact analysis and detection of single points of failure.</li>
-            <li><strong>Co-built TransitPilot</strong> at the ZenSpark hackathon: a 6-agent LangGraph supply-chain copilot on AgentMesh with human approval. In a simulated port closure it priced a <span class="m">$109K plan protecting $405K margin</span> at ~$0.001 per run.</li>
-            <li><strong>Built intelligent document processing pipelines</strong> combining Azure Document Intelligence OCR, LLM structured extraction and rule-based validation: <span class="m">99% accuracy on 10,000+ documents</span>, cutting manual effort by <span class="m">90%</span>.</li>
-            <li><strong>Established an AI observability stack</strong> with Arize Phoenix, Prometheus and Grafana for LLM tracing, evaluation and performance monitoring.</li>
-          </ul>
-          <div class="chips"><span class="chip accent">LangGraph</span><span class="chip accent">MCP</span><span class="chip">Google ADK</span><span class="chip">Vertex AI Gemini</span><span class="chip">BigQuery</span><span class="chip">Cloud Run</span><span class="chip">FastAPI</span><span class="chip">React / Vite</span><span class="chip">Azure Document Intelligence</span><span class="chip">Arize Phoenix</span><span class="chip">Grafana</span></div>
-        </article>
-
-        <article class="card job reveal">
-          <div class="job-head">
-            <div>
-              <h3 class="job-title">Data Scientist Intern, AI Team</h3>
-              <div class="job-org"><a href="https://www.airasia.com/">AirAsia Ikhlas</a><span><i class="bx bx-map"></i> Kuala Lumpur, Malaysia</span></div>
-            </div>
-            <span class="job-date">May 2025 – Jul 2025</span>
-          </div>
-          <ul>
-            <li><strong>Delivered a customer-facing MCP chatbot to production</strong> (Next.js/TypeScript, FastAPI, Gemini) with real-time streaming and memory, from discovery to launch inside a three-month internship.</li>
-            <li><strong>Orchestrated multi-step agentic workflows</strong> in LangGraph and LangChain with hybrid retrieval (GraphQL + FAISS), and built the LLM evaluation that reached <span class="m">96% response accuracy</span>, reducing manual sales effort by <span class="m">40%</span>.</li>
-            <li>Added Gemini JSON function calling, English and Malay support, Redis caching with background pre-warming, and fallback and hallucination filters validated across 30+ stress-test sessions.</li>
-          </ul>
-          <div class="chips"><span class="chip accent">MCP</span><span class="chip accent">LangGraph</span><span class="chip">LangChain</span><span class="chip">Gemini</span><span class="chip">FAISS</span><span class="chip">GraphQL</span><span class="chip">Redis</span><span class="chip">Next.js</span><span class="chip">FastAPI</span></div>
-        </article>
-
-        <article class="card job reveal">
-          <div class="job-head">
-            <div>
-              <h3 class="job-title">Senior Software Engineer</h3>
-              <div class="job-org"><a href="https://www.aurigo.com/">Aurigo</a><span><i class="bx bx-map"></i> Bangalore, India</span></div>
-            </div>
-            <span class="job-date">Dec 2018 – Sep 2024</span>
-          </div>
-          <ul>
-            <li><strong>Automated CI/CD build and release pipelines</strong>, cutting deployment cycle time by <span class="m">35%</span> and accelerating enterprise releases.</li>
-            <li><strong>Built an ML audience-clustering and recommendation system</strong> segmenting priority accounts for personalised campaigns, lifting click-through rates by <span class="m">24%</span>.</li>
-            <li><strong>Architected an end-to-end churn-prediction pipeline</strong> (XGBoost, LightGBM, SHAP) on user telemetry, with automated FastAPI scoring jobs feeding customer success, reducing attrition by <span class="m">18%</span>.</li>
-            <li>Recognised with multiple <strong>Bravo and Spot Awards</strong> for technical excellence, ownership and cross-team coordination, including a 20% reduction in post-release defects.</li>
-          </ul>
-          <div class="chips"><span class="chip">Python</span><span class="chip">XGBoost</span><span class="chip">LightGBM</span><span class="chip">SHAP</span><span class="chip">FastAPI</span><span class="chip">CI/CD</span><span class="chip">Clustering</span><span class="chip">Recommendation Systems</span></div>
-        </article>
-
-        <article class="card job reveal">
-          <div class="job-head">
-            <div>
-              <h3 class="job-title">Graduate Development Programme</h3>
-              <div class="job-org"><a href="https://www.dxc.com/">DXC Technology</a><span><i class="bx bx-map"></i> Bangalore, India</span></div>
-            </div>
-            <span class="job-date">Sep 2018 – Dec 2018</span>
-          </div>
-          <ul>
-            <li>Completed training in Agile software development, SDLC, and product and engineering lifecycle practices.</li>
-          </ul>
-          <div class="chips"><span class="chip">Agile</span><span class="chip">SDLC</span></div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= PROJECTS ================= -->
-  <section id="projects" class="alt">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">Projects</span>
-        <h2>Selected work</h2>
-        <p>Production systems first, then the data-science projects that got me here. Open any card for the problem, approach and result.</p>
-      </div>
-
-      <div class="featured">
-        <article class="card feature reveal">
-          <div class="feature-media"><span class="ribbon">Flagship</span><img src="assets/img/project/thread.webp" alt="THREAD AI governance platform" width="900" height="600" loading="lazy"></div>
-          <div class="feature-body">
-            <span class="kicker">Zensar · Fortune 500 retail · AI governance</span>
-            <h3>THREAD: AI registry &amp; governance platform</h3>
-            <p>One place to see every AI use case, agent and model: who owns it, where it runs, whether it's used and what it costs. Leadership uses it to redirect AI spend.</p>
-            <div class="feature-stats">
-              <div><b>100+</b><span>AI use cases tracked</span></div>
-              <div><b>4+ teams</b><span>plus CFO &amp; CTO</span></div>
-              <div><b>Millions</b><span>in AI spend redirected</span></div>
-            </div>
-            <div class="chips"><span class="chip">React / Vite</span><span class="chip">FastAPI</span><span class="chip">Cloud Run</span><span class="chip">BigQuery</span><span class="chip">Vertex AI Gemini</span></div>
-            <a class="link venobox" href="projects/thread.html" data-vbtype="iframe" data-gall="projects">Read case study <i class="bx bx-right-arrow-alt"></i></a>
-          </div>
-        </article>
-
-        <article class="card feature reveal">
-          <div class="feature-media"><img src="assets/img/project/agentgraph.webp" alt="Agent dependency intelligence graph" width="900" height="600" loading="lazy"></div>
-          <div class="feature-body">
-            <span class="kicker">Zensar · GCP · Knowledge graph</span>
-            <h3>Agent dependency intelligence graph</h3>
-            <p>Reconciles every GCP AI asset across four lenses (registered, deployed, used, being built) so teams can run impact analysis and spot single points of failure before they bite.</p>
-            <div class="feature-stats">
-              <div><b>1,000+</b><span>AI assets reconciled</span></div>
-              <div><b>4</b><span>lenses per asset</span></div>
-              <div><b>SPOF</b><span>detection built in</span></div>
-            </div>
-            <div class="chips"><span class="chip">Knowledge Graph</span><span class="chip">GCP</span><span class="chip">BigQuery</span><span class="chip">Python</span></div>
-            <a class="link venobox" href="projects/agent-dependency-graph.html" data-vbtype="iframe" data-gall="projects">Read case study <i class="bx bx-right-arrow-alt"></i></a>
-          </div>
-        </article>
-
-        <article class="card feature reveal">
-          <a class="feature-media venobox" href="projects/transitpilot.html" data-vbtype="iframe" data-gall="projects-media" aria-label="Watch the TransitPilot demo and case study"><span class="ribbon">Hackathon &middot; Demo video</span><img src="assets/img/project/transitpilot/dependency-graph.webp" alt="TransitPilot dependency graph tracing a port hazard to suppliers, DCs and product categories" width="1280" height="740" loading="lazy"><span class="play-badge"><i class="bx bx-play"></i> Watch the 7-min demo</span></a>
-          <div class="feature-body">
-            <span class="kicker">Zensar ZenSpark hackathon · Supply-chain decision intelligence</span>
-            <h3>TransitPilot: AI supply-chain copilot</h3>
-            <p>Six LangGraph agents on Zensar AgentMesh detect a port or lane disruption, trace it through suppliers and distribution centres to the shelf, rank sea, air, rail and road alternatives by net profit, and stop for human approval before anything is booked. Built for retail, but designed for any shipment-heavy network, including manufacturing, CPG and logistics.</p>
-            <div class="feature-stats">
-              <div><b>$249,938</b><span>revenue at risk surfaced</span></div>
-              <div><b>+$48,391</b><span>net profit of the plan</span></div>
-              <div><b>$405K</b><span>margin protected (2nd sim)</span></div>
-              <div><b>~$0.001</b><span>per run</span></div>
-            </div>
-            <div class="chips"><span class="chip accent">LangGraph</span><span class="chip">AgentMesh</span><span class="chip">6 agents + human gate</span><span class="chip">PostGIS routing</span><span class="chip">SAP / Oracle / NetSuite ready</span></div>
-            <a class="link venobox" href="projects/transitpilot.html" data-vbtype="iframe" data-gall="projects">Watch demo &amp; read case study <i class="bx bx-right-arrow-alt"></i></a>
-          </div>
-        </article>
-
-        <article class="card feature reveal">
-          <div class="feature-media"><img src="assets/img/project/idp.webp" alt="Intelligent document processing pipeline" width="900" height="600" loading="lazy"></div>
-          <div class="feature-body">
-            <span class="kicker">Zensar · Document AI</span>
-            <h3>Intelligent document processing</h3>
-            <p>OCR, LLM structured extraction and rule-based validation in one pipeline, turning unstructured business documents into clean, checked data.</p>
-            <div class="feature-stats">
-              <div><b>99%</b><span>extraction accuracy</span></div>
-              <div><b>10,000+</b><span>documents processed</span></div>
-              <div><b>90%</b><span>less manual effort</span></div>
-            </div>
-            <div class="chips"><span class="chip">Azure Document Intelligence</span><span class="chip">LLM extraction</span><span class="chip">Validation rules</span><span class="chip">Python</span></div>
-            <a class="link venobox" href="projects/idp.html" data-vbtype="iframe" data-gall="projects">Read case study <i class="bx bx-right-arrow-alt"></i></a>
-          </div>
-        </article>
-
-        <article class="card feature reveal">
-          <div class="feature-media"><img src="assets/img/project/chatbot.webp" alt="AirAsia Ikhlas MCP chatbot" width="900" height="600" loading="lazy"></div>
-          <div class="feature-body">
-            <span class="kicker">AirAsia Ikhlas · Production chatbot</span>
-            <h3>Customer-facing MCP chatbot</h3>
-            <p>A streaming, memory-aware assistant on MCP and Gemini, with LangGraph workflows and hybrid GraphQL + FAISS retrieval, taken from discovery to production in three months.</p>
-            <div class="feature-stats">
-              <div><b>96%</b><span>response accuracy</span></div>
-              <div><b>40%</b><span>less manual sales effort</span></div>
-              <div><b>3 months</b><span>discovery to production</span></div>
-            </div>
-            <div class="chips"><span class="chip">MCP</span><span class="chip">LangGraph</span><span class="chip">Gemini</span><span class="chip">FAISS</span><span class="chip">Next.js</span><span class="chip">FastAPI</span></div>
-            <a class="link venobox" href="projects/airasia-chatbot.html" data-vbtype="iframe" data-gall="projects">Read case study <i class="bx bx-right-arrow-alt"></i></a>
-          </div>
-        </article>
-      </div>
-
-      <div class="sub-head reveal" style="margin-top:60px;"><h3>More projects</h3><span>GenAI, ML and analytics</span></div>
-      <div class="proj-grid">
-        <a class="card proj reveal venobox" href="projects/graphrag-chatbot.html" data-vbtype="iframe" data-gall="projects">
-          <div class="proj-media"><img src="assets/img/project/nfu.webp" alt="GraphRAG enterprise chatbot" width="900" height="600" loading="lazy"></div>
-          <div class="proj-body"><span class="kicker">GraphRAG</span><h4>GraphRAG enterprise chatbot</h4><p>Neo4j knowledge graphs plus LLM reasoning for multi-hop questions that flat vector search can't answer.</p><div class="chips"><span class="chip">GraphRAG</span><span class="chip">Neo4j</span><span class="chip">LLM</span></div></div>
+      <div class="mini-grid">
+        <a class="card mini reveal venobox" href="projects/thread.html" data-vbtype="iframe" data-gall="home-projects">
+          <div class="mini-media"><img src="assets/img/project/thread.webp" alt="THREAD AI governance platform" width="900" height="600" loading="lazy"><span class="ribbon">Flagship</span></div>
+          <div class="mini-body"><span class="kicker">Zensar · AI governance</span><h3>THREAD</h3><p>AI registry tracking 100+ use cases, used by the CFO, CTO and 4+ teams to redirect AI spend.</p><span class="tile-go">Read case study <i class="bx bx-right-arrow-alt"></i></span></div>
         </a>
-        <a class="card proj reveal venobox" href="projects/wellness-chatbot.html" data-vbtype="iframe" data-gall="projects">
-          <div class="proj-media"><img src="assets/img/project/wellness.webp" alt="Wellness chatbot with RAG" width="900" height="481" loading="lazy"></div>
-          <div class="proj-body"><span class="kicker">RAG</span><h4>Wellness chatbot with RAG</h4><p>Personalised wellness recommendations grounded in a curated corpus, with gamification to keep users engaged.</p><div class="chips"><span class="chip">RAG</span><span class="chip">FAISS</span><span class="chip">Streamlit</span></div></div>
+        <a class="card mini reveal venobox" href="projects/transitpilot.html" data-vbtype="iframe" data-gall="home-projects">
+          <div class="mini-media"><img src="assets/img/project/transitpilot/dependency-graph.webp" alt="TransitPilot dependency graph" width="1280" height="740" loading="lazy"><span class="play-badge"><i class="bx bx-play"></i> Demo video</span></div>
+          <div class="mini-body"><span class="kicker">Hackathon · Supply chain</span><h3>TransitPilot</h3><p>Six AI agents and a human approval gate that price disruption recovery plans by net profit.</p><span class="tile-go">Watch demo <i class="bx bx-right-arrow-alt"></i></span></div>
         </a>
-        <a class="card proj reveal venobox" href="projects/sustainable-ai-agent.html" data-vbtype="iframe" data-gall="projects">
-          <div class="proj-media"><img src="assets/img/project/aiag.webp" alt="Sustainable AI agent" width="900" height="900" loading="lazy"></div>
-          <div class="proj-body"><span class="kicker">Agentic AI</span><h4>Agentic AI for sustainability</h4><p>A LangGraph agent that plans and runs multi-step sustainability analysis, calling tools and data sources as needed.</p><div class="chips"><span class="chip">LangGraph</span><span class="chip">Agents</span><span class="chip">Python</span></div></div>
-        </a>
-        <a class="card proj reveal venobox" href="projects/customer-churn.html" data-vbtype="iframe" data-gall="projects">
-          <div class="proj-media"><img src="assets/img/project/churn.webp" alt="Customer churn analysis" width="900" height="900" loading="lazy"></div>
-          <div class="proj-body"><span class="kicker">Machine learning</span><h4>Customer churn modelling</h4><p>End-to-end churn pipeline that flags at-risk customers and surfaces the drivers of churn for the business.</p><div class="chips"><span class="chip">Scikit-learn</span><span class="chip">Power BI</span></div></div>
-        </a>
-        <a class="card proj reveal venobox" href="projects/movie-recommendation.html" data-vbtype="iframe" data-gall="projects">
-          <div class="proj-media"><img src="assets/img/project/movier.webp" alt="Movie recommendation system" width="900" height="900" loading="lazy"></div>
-          <div class="proj-body"><span class="kicker">Recommender</span><h4>Movie recommendation system</h4><p>Hybrid collaborative and content-based recommender that replaces one global popularity list with personal rankings.</p><div class="chips"><span class="chip">Scikit-learn</span><span class="chip">NLP</span></div></div>
-        </a>
-        <a class="card proj reveal venobox" href="projects/health-risk-prediction.html" data-vbtype="iframe" data-gall="projects">
-          <div class="proj-media"><img src="assets/img/project/mental.webp" alt="Health risk prediction" width="900" height="900" loading="lazy"></div>
-          <div class="proj-body"><span class="kicker">Predictive analytics</span><h4>Health risk prediction</h4><p>Classification models over routine health indicators to flag elevated-risk cases for earlier intervention.</p><div class="chips"><span class="chip">Classification</span><span class="chip">Python</span></div></div>
-        </a>
-        <a class="card proj reveal venobox" href="projects/taiwan-aqi.html" data-vbtype="iframe" data-gall="projects">
-          <div class="proj-media"><img src="assets/img/project/taiwan.webp" alt="Taiwan air quality analysis" width="900" height="900" loading="lazy"></div>
-          <div class="proj-body"><span class="kicker">Data analysis</span><h4>Taiwan air-quality analysis</h4><p>Station-level time-series analysis that turns raw AQI readings into spatial and seasonal trends.</p><div class="chips"><span class="chip">Pandas</span><span class="chip">Visualisation</span></div></div>
-        </a>
-        <a class="card proj reveal venobox" href="projects/hotel-booking.html" data-vbtype="iframe" data-gall="projects">
-          <div class="proj-media"><img src="assets/img/project/hotel.webp" alt="Hotel booking demand analysis" width="900" height="900" loading="lazy"></div>
-          <div class="proj-body"><span class="kicker">Data analysis</span><h4>Hotel booking demand</h4><p>Exploratory analysis of guests, seasonality and cancellations to show what matters for demand planning.</p><div class="chips"><span class="chip">Pandas</span><span class="chip">EDA</span></div></div>
-        </a>
-        <a class="card proj reveal" href="https://github.com/mohmuz14">
-          <div class="proj-media" style="display:grid;place-items:center;background:linear-gradient(135deg,#0f1729,#13233a);"><i class="bx bxl-github" style="font-size:4.5rem;color:#86efac;"></i></div>
-          <div class="proj-body"><span class="kicker">Open source</span><h4>More on GitHub</h4><p>Code, notebooks and experiments, including the projects above.</p><div class="chips"><span class="chip accent">github.com/mohmuz14</span></div></div>
+        <a class="card mini reveal venobox" href="projects/agent-dependency-graph.html" data-vbtype="iframe" data-gall="home-projects">
+          <div class="mini-media"><img src="assets/img/project/agentgraph.webp" alt="Agent dependency intelligence graph" width="900" height="600" loading="lazy"></div>
+          <div class="mini-body"><span class="kicker">Zensar · GCP knowledge graph</span><h3>Agent dependency graph</h3><p>Reconciles 1,000+ GCP AI assets across four lenses for impact analysis and SPOF detection.</p><span class="tile-go">Read case study <i class="bx bx-right-arrow-alt"></i></span></div>
         </a>
       </div>
     </div>
   </section>
 
-  <!-- ================= CERTIFICATIONS ================= -->
-  <section id="certifications">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">Certifications</span>
-        <h2>Verified credentials</h2>
-        <p>5+ professional certifications in GenAI, agents and cloud. Each badge links to its public Credly record.</p>
-        <div class="cert-stats">
-          <div><b>5+</b><span>verified certifications</span></div>
-          <div><b>4</b><span>issuers: Anthropic, AWS, Google Cloud, Microsoft</span></div>
-          <div><b>10</b><span>certificates, courses &amp; awards</span></div>
-        </div>
-        <a class="btn btn-ghost cert-cta" href="https://www.credly.com/users/mohammed-muzeeb-shaik"><i class="bx bx-badge-check"></i> View all badges on Credly</a>
+  <section id="snapshot" class="alt">
+    <div class="container snapshot-grid">
+      <div class="card snap reveal">
+        <div class="snap-head"><h3>Career at a glance</h3><a href="experience.html">Full timeline <i class="bx bx-right-arrow-alt"></i></a></div>
+        <ol class="glance">
+          <li><span class="g-date">2026 – now</span><div><b>Lead AI/ML Engineer</b><span>Zensar Technologies</span></div></li>
+          <li><span class="g-date">2025</span><div><b>Data Scientist Intern, AI Team</b><span>AirAsia Ikhlas · Kuala Lumpur</span></div></li>
+          <li><span class="g-date">2018 – 2024</span><div><b>Senior Software Engineer</b><span>Aurigo</span></div></li>
+          <li><span class="g-date">2018</span><div><b>Graduate Development Programme</b><span>DXC Technology</span></div></li>
+        </ol>
       </div>
-
-      <div class="badge-grid">
-        <div class="card badge-card reveal">
-          <img class="badge-img" src="https://images.credly.com/images/7583afbc-4aab-4c7d-8af4-d9af72786ab3/linkedin_thumb_blob" alt="Claude Certified Architect - Professional badge" width="132" height="132" loading="lazy">
-          <h4>Claude Certified Architect &ndash; Professional</h4>
-          <span class="issuer">Anthropic</span><span class="date">Issued Sep 2026</span>
-          <a class="verify" href="https://www.credly.com/badges/71382cd5-4eca-4d52-8481-08dd1db836c5/public_url"><i class="bx bx-check-shield"></i> Verify on Credly</a>
-        </div>
-        <div class="card badge-card reveal">
-          <img class="badge-img" src="https://images.credly.com/images/52c6e5ac-9516-4944-a4df-e31b23c9bbf2/linkedin_thumb_blob" alt="AWS Certified Generative AI Developer - Professional badge" width="132" height="132" loading="lazy">
-          <h4>AWS Certified Generative AI Developer &ndash; Professional</h4>
-          <span class="issuer">Amazon Web Services</span><span class="date">Issued Dec 2026</span>
-          <a class="verify" href="https://www.credly.com/badges/23822367-af08-4988-9a24-15d491123f0f/public_url"><i class="bx bx-check-shield"></i> Verify on Credly</a>
-        </div>
-        <div class="card badge-card reveal">
-          <img class="badge-img" src="https://images.credly.com/images/f101c6ac-8a2d-4220-b381-70e3e6c364e3/linkedin_thumb_blob" alt="Claude Certified Developer - Foundations badge" width="132" height="132" loading="lazy">
-          <h4>Claude Certified Developer &ndash; Foundations</h4>
-          <span class="issuer">Anthropic</span><span class="date">Issued Aug 2026</span>
-          <a class="verify" href="https://www.credly.com/badges/dcc0e4b0-7256-476e-aa3f-b04f64113417/public_url"><i class="bx bx-check-shield"></i> Verify on Credly</a>
-        </div>
-        <div class="card badge-card reveal">
-          <img class="badge-img" src="https://images.credly.com/images/73e93208-0df3-435d-b58c-07c8ee6019d9/linkedin_thumb_blob" alt="Google Cloud Certified Partner Specialist - Gemini Enterprise Agent Development badge" width="132" height="132" loading="lazy">
-          <h4>Partner Specialist &ndash; Gemini Enterprise Agent Development (ADK)</h4>
-          <span class="issuer">Google Cloud</span><span class="date">Issued Nov 2026</span>
-          <a class="verify" href="https://www.credly.com/badges/01ab0a8c-5d2c-4613-b80b-3ff6c8e1ae3d/public_url"><i class="bx bx-check-shield"></i> Verify on Credly</a>
-        </div>
-        <div class="card badge-card reveal">
-          <img class="badge-img" src="https://images.credly.com/images/f60a9c9d-dcec-408f-ab03-fe345a2a2d57/linkedin_thumb_blob" alt="Microsoft Agentic AI Hackathon - Proficient badge" width="132" height="132" loading="lazy">
-          <h4>Agentic AI &ndash; Proficient (Azure)</h4>
-          <span class="issuer">Microsoft</span><span class="date">Issued Nov 2026</span>
-          <a class="verify" href="https://www.credly.com/badges/2de21240-ebac-4916-9606-ff5140e66663/public_url"><i class="bx bx-check-shield"></i> Verify on Credly</a>
-        </div>
-      </div>
-
-      <div class="sub-head reveal" style="margin-top:60px;"><h3>Certificates, courses &amp; awards</h3><span>Click to view full size</span></div>
-      <div class="gallery">
-        <a class="card gallery-item venobox reveal" href="assets/img/certification/claude.webp" data-gall="certs" title="Claude Certified Developer – Foundations · Anthropic">
-          <div class="gallery-thumb"><img src="assets/img/certification/claude.webp" alt="Claude Certified Developer certificate" width="1600" height="1237" loading="lazy"><span class="zoom"><i class="bx bx-expand-alt"></i></span></div>
-          <div class="gallery-body"><span class="tag">Certificate</span><h4>Claude Certified Developer</h4><p>Anthropic · Aug 2026</p></div>
+      <div class="card snap reveal">
+        <div class="snap-head"><h3>Verified credentials</h3><a href="certifications.html">All certifications <i class="bx bx-right-arrow-alt"></i></a></div>
+        <a class="badge-strip" href="certifications.html" aria-label="View all certifications">
+            <img src="https://images.credly.com/images/7583afbc-4aab-4c7d-8af4-d9af72786ab3/linkedin_thumb_blob" alt="Claude Certified Architect - Professional badge" width="96" height="96" loading="lazy">
+            <img src="https://images.credly.com/images/52c6e5ac-9516-4944-a4df-e31b23c9bbf2/linkedin_thumb_blob" alt="AWS Certified Generative AI Developer - Professional badge" width="96" height="96" loading="lazy">
+            <img src="https://images.credly.com/images/f101c6ac-8a2d-4220-b381-70e3e6c364e3/linkedin_thumb_blob" alt="Claude Certified Developer - Foundations badge" width="96" height="96" loading="lazy">
+            <img src="https://images.credly.com/images/73e93208-0df3-435d-b58c-07c8ee6019d9/linkedin_thumb_blob" alt="Google Cloud Certified Partner Specialist - Gemini Enterprise Agent Development badge" width="96" height="96" loading="lazy">
+            <img src="https://images.credly.com/images/f60a9c9d-dcec-408f-ab03-fe345a2a2d57/linkedin_thumb_blob" alt="Microsoft Agentic AI Hackathon - Proficient badge" width="96" height="96" loading="lazy">
         </a>
-        <a class="card gallery-item venobox reveal" href="assets/img/certification/AWS_Certification.webp" data-gall="certs" title="AWS Cloud Quest: Generative AI Practitioner">
-          <div class="gallery-thumb"><img src="assets/img/certification/AWS_Certification.webp" alt="AWS Cloud Quest Generative AI Practitioner certificate" width="1600" height="1236" loading="lazy"><span class="zoom"><i class="bx bx-expand-alt"></i></span></div>
-          <div class="gallery-body"><span class="tag">Course</span><h4>AWS Cloud Quest: Generative AI</h4><p>Amazon Web Services · 2024</p></div>
-        </a>
-        <a class="card gallery-item venobox reveal" href="assets/img/certification/gcp.webp" data-gall="certs" title="Google Cloud Data Analytics">
-          <div class="gallery-thumb"><img src="assets/img/certification/gcp.webp" alt="Google Cloud Data Analytics certificate" width="1600" height="1237" loading="lazy"><span class="zoom"><i class="bx bx-expand-alt"></i></span></div>
-          <div class="gallery-body"><span class="tag">Course</span><h4>Google Cloud Data Analytics</h4><p>Google Cloud Career Launchpad · Jan 2025</p></div>
-        </a>
-        <a class="card gallery-item venobox reveal" href="assets/img/certification/py.webp" data-gall="certs" title="Python Data Structures · University of Michigan">
-          <div class="gallery-thumb"><img src="assets/img/certification/py.webp" alt="Python Data Structures certificate" width="1584" height="1224" loading="lazy"><span class="zoom"><i class="bx bx-expand-alt"></i></span></div>
-          <div class="gallery-body"><span class="tag">Course</span><h4>Python Data Structures</h4><p>University of Michigan · Jan 2024</p></div>
-        </a>
-        <a class="card gallery-item venobox reveal" href="assets/img/certification/sql.webp" data-gall="certs" title="SQL (Intermediate) · HackerRank">
-          <div class="gallery-thumb"><img src="assets/img/certification/sql.webp" alt="HackerRank SQL Intermediate certificate" width="1600" height="1219" loading="lazy"><span class="zoom"><i class="bx bx-expand-alt"></i></span></div>
-          <div class="gallery-body"><span class="tag">Course</span><h4>SQL (Intermediate)</h4><p>HackerRank · Sep 2023</p></div>
-        </a>
-        <a class="card gallery-item venobox reveal" href="assets/img/certification/br.webp" data-gall="certs" title="Bravo Award – We Culture · Aurigo">
-          <div class="gallery-thumb"><img src="assets/img/certification/br.webp" alt="Bravo Award certificate" width="1425" height="1008" loading="lazy"><span class="zoom"><i class="bx bx-expand-alt"></i></span></div>
-          <div class="gallery-body"><span class="tag award">Award</span><h4>Bravo Award &ndash; We Culture</h4><p>Aurigo · Excellence in quality</p></div>
-        </a>
-        <a class="card gallery-item venobox reveal" href="assets/img/certification/bravo.webp" data-gall="certs" title="Bravo Award – Beyond COD · Aurigo">
-          <div class="gallery-thumb"><img src="assets/img/certification/bravo.webp" alt="Bravo Award Beyond COD certificate" width="1600" height="1132" loading="lazy"><span class="zoom"><i class="bx bx-expand-alt"></i></span></div>
-          <div class="gallery-body"><span class="tag award">Award</span><h4>Bravo Award &ndash; Beyond COD</h4><p>Aurigo · 20% fewer post-release defects</p></div>
-        </a>
-        <a class="card gallery-item venobox reveal" href="assets/img/certification/spot.webp" data-gall="certs" title="Spot Award – Ownership · Aurigo">
-          <div class="gallery-thumb"><img src="assets/img/certification/spot.webp" alt="Spot Award certificate" width="1600" height="1035" loading="lazy"><span class="zoom"><i class="bx bx-expand-alt"></i></span></div>
-          <div class="gallery-body"><span class="tag award">Award</span><h4>Spot Award &ndash; Ownership</h4><p>Aurigo · Key values</p></div>
-        </a>
-        <a class="card gallery-item venobox reveal" href="assets/img/certification/ikhlas.webp" data-gall="certs" title="AirAsia Ikhlas internship certificate">
-          <div class="gallery-thumb"><img src="assets/img/certification/ikhlas.webp" alt="AirAsia Ikhlas internship certificate" width="1500" height="844" loading="lazy"><span class="zoom"><i class="bx bx-expand-alt"></i></span></div>
-          <div class="gallery-body"><span class="tag">Experience</span><h4>AirAsia Ikhlas internship</h4><p>Kuala Lumpur · 2025</p></div>
-        </a>
-        <a class="card gallery-item venobox reveal" href="assets/img/certification/Masters.webp" data-gall="certs" title="MSc Data Science degree · University of Malaya">
-          <div class="gallery-thumb"><img src="assets/img/certification/Masters.webp" alt="MSc Data Science degree certificate" width="1240" height="1755" loading="lazy"><span class="zoom"><i class="bx bx-expand-alt"></i></span></div>
-          <div class="gallery-body"><span class="tag">Degree</span><h4>MSc Data Science</h4><p>University of Malaya · CGPA 3.98</p></div>
-        </a>
+        <p class="snap-note"><b>5+</b> certifications from Anthropic, AWS, Google Cloud and Microsoft, each verifiable on Credly.</p>
       </div>
     </div>
   </section>
 
-  <!-- ================= SKILLS ================= -->
-  <section id="skills" class="alt">
+  <section id="cta">
     <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">Skills</span>
-        <h2>Toolkit</h2>
-        <p>Highlighted items are the ones I use daily in production.</p>
-      </div>
-      <div class="skills-grid">
-        <div class="card skill-group reveal"><header><i class="bx bx-bot"></i><h3>Generative AI &amp; Agents</h3></header>
-          <div class="chips"><span class="chip core">LangGraph</span><span class="chip core">MCP</span><span class="chip core">LangChain</span><span class="chip">Google ADK</span><span class="chip">CrewAI</span><span class="chip">Multi-Agent Systems</span><span class="chip">Human-in-the-Loop</span><span class="chip">n8n</span></div></div>
-        <div class="card skill-group reveal"><header><i class="bx bx-chip"></i><h3>LLMs &amp; Evaluation</h3></header>
-          <div class="chips"><span class="chip core">Gemini</span><span class="chip core">Azure OpenAI</span><span class="chip">GPT</span><span class="chip">Claude</span><span class="chip">Prompt &amp; Context Engineering</span><span class="chip">LLM Evaluation</span><span class="chip">Guardrails</span><span class="chip">Fine-tuning</span></div></div>
-        <div class="card skill-group reveal"><header><i class="bx bx-git-repo-forked"></i><h3>RAG &amp; Knowledge</h3></header>
-          <div class="chips"><span class="chip core">GraphRAG</span><span class="chip core">Neo4j</span><span class="chip">Hybrid RAG</span><span class="chip">Knowledge Graphs</span><span class="chip">Text2SQL</span><span class="chip">Text2Cypher</span><span class="chip">FAISS</span><span class="chip">Qdrant</span><span class="chip">Pinecone</span></div></div>
-        <div class="card skill-group reveal"><header><i class="bx bx-cloud"></i><h3>Cloud &amp; Full-Stack</h3></header>
-          <div class="chips"><span class="chip core">Vertex AI</span><span class="chip core">BigQuery</span><span class="chip core">Cloud Run</span><span class="chip core">FastAPI</span><span class="chip">Azure</span><span class="chip">AWS</span><span class="chip">React</span><span class="chip">Next.js</span><span class="chip">REST</span><span class="chip">GraphQL</span><span class="chip">Hasura</span></div></div>
-        <div class="card skill-group reveal"><header><i class="bx bx-line-chart"></i><h3>LLMOps &amp; DevOps</h3></header>
-          <div class="chips"><span class="chip core">Arize Phoenix</span><span class="chip">Prometheus</span><span class="chip">Grafana</span><span class="chip">LLM Tracing</span><span class="chip core">Docker</span><span class="chip">Kubernetes</span><span class="chip">Git &amp; GitHub</span><span class="chip">GitLab</span><span class="chip">CI/CD</span></div></div>
-        <div class="card skill-group reveal"><header><i class="bx bx-brain"></i><h3>Machine Learning</h3></header>
-          <div class="chips"><span class="chip core">Scikit-learn</span><span class="chip">PyTorch</span><span class="chip">TensorFlow</span><span class="chip core">XGBoost</span><span class="chip">LightGBM</span><span class="chip">SHAP</span><span class="chip">NLP</span><span class="chip">Vision AI</span><span class="chip">Predictive Modeling</span><span class="chip">Recommendation Systems</span></div></div>
-        <div class="card skill-group reveal"><header><i class="bx bx-code-curly"></i><h3>Languages &amp; Data</h3></header>
-          <div class="chips"><span class="chip core">Python</span><span class="chip core">SQL</span><span class="chip">TypeScript</span><span class="chip">JavaScript</span><span class="chip">Java</span><span class="chip">R</span><span class="chip">Spark</span><span class="chip">PostgreSQL</span><span class="chip">PostGIS</span><span class="chip">NoSQL</span><span class="chip">Power BI</span><span class="chip">Tableau</span></div></div>
-        <div class="card skill-group reveal"><header><i class="bx bx-sitemap"></i><h3>Architecture &amp; Leadership</h3></header>
-          <div class="chips"><span class="chip core">System Design</span><span class="chip">Scalability</span><span class="chip">Responsible AI</span><span class="chip">Cost Optimization</span><span class="chip core">Stakeholder Management</span><span class="chip">Team Leadership</span><span class="chip">Agile Delivery</span></div></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= ACHIEVEMENTS ================= -->
-  <section id="achievements">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">Recognition</span>
-        <h2>Achievements</h2>
-      </div>
-      <div class="ach-grid">
-        <div class="card ach reveal"><i class="bx bx-trophy"></i><b>Top 100</b><h4>Zensar employee</h4><p>Named one of Zensar's Top 100 employees.</p></div>
-        <div class="card ach reveal"><i class="bx bx-group"></i><b>Top 10 Team</b><h4>Innovation &amp; client appreciation</h4><p>Part of a Top 10 Team Award for innovation and client appreciation at Zensar.</p></div>
-        <div class="card ach green reveal"><i class="bx bx-network-chart"></i><b>CFO &amp; CTO</b><h4>THREAD adopted by leadership</h4><p>Used by the CFO, CTO and 4+ teams to steer AI spend across 100+ use cases.</p></div>
-        <div class="card ach green reveal"><i class="bx bx-bulb"></i><b>$405K</b><h4>Margin protected in simulation</h4><p>TransitPilot priced a $109K recovery plan at ~$0.001 per run at the ZenSpark hackathon.</p></div>
-        <div class="card ach reveal"><i class="bx bx-medal"></i><b>Bravo &amp; Spot</b><h4>Multiple awards at Aurigo</h4><p>For technical excellence, leadership, ownership and cross-team coordination.</p></div>
-        <div class="card ach teal reveal"><i class="bx bxs-graduation"></i><b>3.98 / 4.0</b><h4>MSc Data Science</h4><p>University of Malaya (QS World #56), completed alongside a production internship.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= EDUCATION ================= -->
-  <section id="education" class="alt">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">Education</span>
-        <h2>Academic background</h2>
-      </div>
-      <div class="edu-grid">
-        <article class="card edu reveal">
-          <div class="edu-media"><img src="assets/img/education/um.jpg" alt="University of Malaya, Kuala Lumpur" width="294" height="172" loading="lazy"></div>
-          <div class="edu-body">
-            <span class="kicker">2024 – 2025 · Kuala Lumpur</span>
-            <h3>MSc in Data Science</h3>
-            <p class="school">University of Malaya &middot; QS World Rank #56</p>
-            <p class="grade">3.98 <small>/ 4.0 CGPA</small></p>
-          </div>
-        </article>
-        <article class="card edu reveal">
-          <div class="edu-media"><img src="assets/img/education/nmit.jpg" alt="NMIT, Bangalore" width="311" height="162" loading="lazy"></div>
-          <div class="edu-body">
-            <span class="kicker">2014 – 2018 · Bangalore</span>
-            <h3>B.E. Electronics &amp; Communication</h3>
-            <p class="school">Nitte Meenakshi Institute of Technology (NMIT)</p>
-            <p class="grade">8.63 <small>/ 10 CGPA</small></p>
-          </div>
-        </article>
-      </div>
-      <div class="card schooling reveal">
-        <span><strong>Kendriya Vidyalaya</strong> &middot; Senior Secondary (2014) &middot; 85.8%</span>
-        <span><strong>Kendriya Vidyalaya</strong> &middot; Secondary (2012) &middot; 10 CGPA</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= CONTACT ================= -->
-  <section id="contact">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">Contact</span>
-        <h2>Let's build something that ships</h2>
-        <p>Open to Lead AI/ML, Forward Deployed Engineer and GenAI architecture roles. The fastest way to reach me is email or LinkedIn.</p>
-      </div>
-      <div class="contact-grid">
-        <div class="card contact-panel reveal">
-          <h3>Reach me directly</h3>
-          <div class="contact-cards">
-          <a class="card contact-card" href="mailto:mohmuzsha786@gmail.com"><i class="bx bx-envelope"></i><div><span>Email</span><b>mohmuzsha786@gmail.com</b></div></a>
-          <a class="card contact-card" href="https://www.linkedin.com/in/mohammed-muzeeb-shaik-a4a119336"><i class="bx bxl-linkedin"></i><div><span>LinkedIn</span><b>Mohammed Muzeeb Shaik</b></div></a>
-          <a class="card contact-card" href="https://github.com/mohmuz14"><i class="bx bxl-github"></i><div><span>GitHub</span><b>github.com/mohmuz14</b></div></a>
-          <a class="card contact-card" href="https://www.credly.com/users/mohammed-muzeeb-shaik"><i class="bx bx-badge-check"></i><div><span>Credly</span><b>Verified badges &amp; certifications</b></div></a>
-          <div class="card contact-card"><i class="bx bx-map"></i><div><span>Location</span><b>Bangalore, India</b></div></div>
-          </div>
-          <a class="btn btn-primary panel-btn" href="assets/cv/Mohammed-Muzeeb-Shaik-CV.pdf" download><i class="bx bx-download"></i> Download resume</a>
+      <div class="card cta-band reveal">
+        <div>
+          <span class="eyebrow">Let's talk</span>
+          <h2>Let's build something that ships</h2>
+          <p>Open to Lead AI/ML, Forward Deployed Engineer and GenAI architecture roles.</p>
         </div>
-
-        <form class="card contact-form reveal" id="contactForm" novalidate data-endpoint="" data-fallback-email="mohmuzsha786@gmail.com">
-          <h3>Send a message</h3>
-          <div class="cf-grid">
-            <div class="cf-field"><label for="cf-name">Name</label><input type="text" id="cf-name" name="name" required autocomplete="name" placeholder="Your name"></div>
-            <div class="cf-field"><label for="cf-email">Email</label><input type="email" id="cf-email" name="email" required autocomplete="email" placeholder="you@company.com"></div>
-          </div>
-          <div class="cf-field"><label for="cf-subject">Subject</label><input type="text" id="cf-subject" name="subject" required placeholder="Role, project or question"></div>
-          <div class="cf-field cf-grow"><label for="cf-message">Message</label><textarea id="cf-message" name="message" rows="4" required placeholder="Tell me a little about it."></textarea></div>
-          <button type="submit" class="btn btn-primary panel-btn"><i class="bx bx-send"></i> Send message</button>
-          <p class="cf-status" id="cfStatus" role="status" aria-live="polite"></p>
-        </form>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="contact.html"><i class="bx bx-envelope"></i> Contact me</a>
+          <a class="btn btn-ghost" href="assets/cv/Mohammed-Muzeeb-Shaik-CV.pdf" download><i class="bx bx-download"></i> Resume</a>
+        </div>
       </div>
     </div>
   </section>
@@ -638,6 +243,7 @@
   <footer>
     <div class="container">
       <p>&copy; 2026 Mohammed Muzeeb Shaik &middot; Lead AI/ML Engineer &middot; Bangalore, India</p>
+      <nav class="foot-links" aria-label="Footer"><a href="about.html">About</a> <a href="experience.html">Experience</a> <a href="projects.html">Projects</a> <a href="certifications.html">Certifications</a> <a href="skills.html">Skills</a> <a href="contact.html">Contact</a></nav>
       <div class="socials">
         <a href="https://www.linkedin.com/in/mohammed-muzeeb-shaik-a4a119336" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
         <a href="https://github.com/mohmuz14" aria-label="GitHub"><i class="bx bxl-github"></i></a>
