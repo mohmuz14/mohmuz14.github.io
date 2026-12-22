@@ -39,7 +39,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
   <link href="assets/vendor/venobox/venobox.min.css" rel="stylesheet">
-  <link href="assets/css/portfolio.css?v=20261208162149" rel="stylesheet">
+  <link href="assets/css/portfolio.css?v=20261222170000" rel="stylesheet">
   <script>document.documentElement.classList.add('js');</script>
 
   <script async src="https://www.googletagmanager.com/gtag/js?id=UA-169007209-3"></script>
@@ -80,8 +80,18 @@
         <p>Production systems first, then the data-science projects that got me here. Open any card for the problem, approach and result.</p>
       </div>
 
+      <div class="filters" role="group" aria-label="Filter projects by type" data-filter="#projectSet">
+        <button type="button" data-f="all" aria-pressed="true">All <span>13</span></button>
+        <button type="button" data-f="agents" aria-pressed="false">AI agents <span>3</span></button>
+        <button type="button" data-f="llm" aria-pressed="false">LLM &amp; RAG <span>4</span></button>
+        <button type="button" data-f="platform" aria-pressed="false">AI governance <span>2</span></button>
+        <button type="button" data-f="ml" aria-pressed="false">Machine learning <span>3</span></button>
+        <button type="button" data-f="data" aria-pressed="false">Data analysis <span>2</span></button>
+      </div>
+      <div id="projectSet">
+      <div class="filter-group">
       <div class="featured">
-        <article class="card feature reveal">
+        <article class="card feature reveal" data-cat="agents">
           <a class="feature-media venobox" href="projects/transitpilot.html" data-vbtype="iframe" data-gall="projects-media" aria-label="Watch the TransitPilot demo and case study"><span class="ribbon">Hackathon &middot; Demo video</span><img src="assets/img/project/transitpilot/dependency-graph.webp" alt="TransitPilot dependency graph tracing a port hazard to suppliers, DCs and product categories" width="1280" height="740" loading="lazy"><span class="play-badge"><i class="bx bx-play"></i> Watch the 7-min demo</span></a>
           <div class="feature-body">
             <span class="kicker">Zensar ZenSpark hackathon · Supply-chain decision intelligence</span>
@@ -98,7 +108,7 @@
           </div>
         </article>
 
-        <article class="card feature reveal">
+        <article class="card feature reveal" data-cat="platform">
           <div class="feature-media"><span class="ribbon">Flagship</span><img class="dash-img" src="assets/img/project/dashboards/thread-registry.webp" alt="THREAD portfolio overview dashboard (illustrative)" width="1400" height="760" loading="lazy"></div>
           <div class="feature-body">
             <span class="kicker">Zensar · Fortune 500 retail · AI governance</span>
@@ -114,7 +124,7 @@
           </div>
         </article>
 
-        <article class="card feature reveal">
+        <article class="card feature reveal" data-cat="platform">
           <div class="feature-media"><img class="dash-img" src="assets/img/project/dashboards/agentgraph-network.webp" alt="Agent dependency graph explorer (illustrative)" width="1400" height="860" loading="lazy"></div>
           <div class="feature-body">
             <span class="kicker">Zensar · GCP · Knowledge graph</span>
@@ -130,7 +140,7 @@
           </div>
         </article>
 
-        <article class="card feature reveal">
+        <article class="card feature reveal" data-cat="llm">
           <div class="feature-media"><img src="assets/img/project/idp.webp" alt="Intelligent document processing pipeline" width="900" height="600" loading="lazy"></div>
           <div class="feature-body">
             <span class="kicker">Zensar · Document AI</span>
@@ -146,7 +156,7 @@
           </div>
         </article>
 
-        <article class="card feature reveal">
+        <article class="card feature reveal" data-cat="agents llm">
           <div class="feature-media"><img src="assets/img/project/chatbot.webp" alt="AirAsia Ikhlas MCP chatbot" width="900" height="600" loading="lazy"></div>
           <div class="feature-body">
             <span class="kicker">AirAsia Ikhlas · Production chatbot</span>
@@ -163,44 +173,48 @@
         </article>
       </div>
 
+      </div>
+      <div class="filter-group">
       <div class="sub-head reveal" style="margin-top:60px;"><h3>More projects</h3><span>GenAI, ML and analytics</span></div>
       <div class="proj-grid">
-        <a class="card proj reveal venobox" href="projects/graphrag-chatbot.html" data-vbtype="iframe" data-gall="projects">
+        <a data-cat="llm" class="card proj tilt reveal venobox" href="projects/graphrag-chatbot.html" data-vbtype="iframe" data-gall="projects">
           <div class="proj-media"><img class="dash-img" src="assets/img/project/dashboards/graphrag-chat.webp" alt="GraphRAG chatbot answering a multi-hop question (illustrative)" width="1280" height="720" loading="lazy"></div>
           <div class="proj-body"><span class="kicker">GraphRAG</span><h4>GraphRAG enterprise chatbot</h4><p>Neo4j knowledge graphs plus LLM reasoning for multi-hop questions that flat vector search can't answer.</p><div class="chips"><span class="chip">GraphRAG</span><span class="chip">Neo4j</span><span class="chip">LLM</span></div></div>
         </a>
-        <a class="card proj reveal venobox" href="projects/wellness-chatbot.html" data-vbtype="iframe" data-gall="projects">
+        <a data-cat="llm" class="card proj tilt reveal venobox" href="projects/wellness-chatbot.html" data-vbtype="iframe" data-gall="projects">
           <div class="proj-media"><img class="dash-img" src="assets/img/project/dashboards/wellness-chat.webp" alt="Wellness companion chatbot with RAG and gamification (illustrative)" width="1280" height="720" loading="lazy"></div>
           <div class="proj-body"><span class="kicker">RAG</span><h4>Wellness chatbot with RAG</h4><p>Personalised wellness recommendations grounded in a curated corpus, with gamification to keep users engaged.</p><div class="chips"><span class="chip">RAG</span><span class="chip">FAISS</span><span class="chip">Streamlit</span></div></div>
         </a>
-        <a class="card proj reveal venobox" href="projects/sustainable-ai-agent.html" data-vbtype="iframe" data-gall="projects">
+        <a data-cat="agents" class="card proj tilt reveal venobox" href="projects/sustainable-ai-agent.html" data-vbtype="iframe" data-gall="projects">
           <div class="proj-media"><img class="dash-img" src="assets/img/project/dashboards/sustain-agent.webp" alt="Agentic sustainability agent run (illustrative)" width="1280" height="720" loading="lazy"></div>
           <div class="proj-body"><span class="kicker">Agentic AI</span><h4>Agentic AI for sustainability</h4><p>A LangGraph agent that plans and runs multi-step sustainability analysis, calling tools and data sources as needed.</p><div class="chips"><span class="chip">LangGraph</span><span class="chip">Agents</span><span class="chip">Python</span></div></div>
         </a>
-        <a class="card proj reveal venobox" href="projects/customer-churn.html" data-vbtype="iframe" data-gall="projects">
+        <a data-cat="ml" class="card proj tilt reveal venobox" href="projects/customer-churn.html" data-vbtype="iframe" data-gall="projects">
           <div class="proj-media"><img class="dash-img" src="assets/img/project/dashboards/churn-dash.webp" alt="Customer churn dashboard (illustrative)" width="1280" height="720" loading="lazy"></div>
           <div class="proj-body"><span class="kicker">Machine learning</span><h4>Customer churn modelling</h4><p>End-to-end churn pipeline that flags at-risk customers and surfaces the drivers of churn for the business.</p><div class="chips"><span class="chip">Scikit-learn</span><span class="chip">Power BI</span></div></div>
         </a>
-        <a class="card proj reveal venobox" href="projects/movie-recommendation.html" data-vbtype="iframe" data-gall="projects">
+        <a data-cat="ml" class="card proj tilt reveal venobox" href="projects/movie-recommendation.html" data-vbtype="iframe" data-gall="projects">
           <div class="proj-media"><img class="dash-img" src="assets/img/project/dashboards/movie-recs.webp" alt="Movie recommendations view (illustrative)" width="1280" height="720" loading="lazy"></div>
           <div class="proj-body"><span class="kicker">Recommender</span><h4>Movie recommendation system</h4><p>Hybrid collaborative and content-based recommender that replaces one global popularity list with personal rankings.</p><div class="chips"><span class="chip">Scikit-learn</span><span class="chip">NLP</span></div></div>
         </a>
-        <a class="card proj reveal venobox" href="projects/health-risk-prediction.html" data-vbtype="iframe" data-gall="projects">
+        <a data-cat="ml" class="card proj tilt reveal venobox" href="projects/health-risk-prediction.html" data-vbtype="iframe" data-gall="projects">
           <div class="proj-media"><img class="dash-img" src="assets/img/project/dashboards/health-risk.webp" alt="Health risk model dashboard (illustrative)" width="1280" height="720" loading="lazy"></div>
           <div class="proj-body"><span class="kicker">Predictive analytics</span><h4>Health risk prediction</h4><p>Classification models over routine health indicators to flag elevated-risk cases for earlier intervention.</p><div class="chips"><span class="chip">Classification</span><span class="chip">Python</span></div></div>
         </a>
-        <a class="card proj reveal venobox" href="projects/taiwan-aqi.html" data-vbtype="iframe" data-gall="projects">
+        <a data-cat="data" class="card proj tilt reveal venobox" href="projects/taiwan-aqi.html" data-vbtype="iframe" data-gall="projects">
           <div class="proj-media"><img class="dash-img" src="assets/img/project/dashboards/taiwan-aqi.webp" alt="Taiwan air-quality dashboard (illustrative)" width="1280" height="720" loading="lazy"></div>
           <div class="proj-body"><span class="kicker">Data analysis</span><h4>Taiwan air-quality analysis</h4><p>Station-level time-series analysis that turns raw AQI readings into spatial and seasonal trends.</p><div class="chips"><span class="chip">Pandas</span><span class="chip">Visualisation</span></div></div>
         </a>
-        <a class="card proj reveal venobox" href="projects/hotel-booking.html" data-vbtype="iframe" data-gall="projects">
+        <a data-cat="data" class="card proj tilt reveal venobox" href="projects/hotel-booking.html" data-vbtype="iframe" data-gall="projects">
           <div class="proj-media"><img class="dash-img" src="assets/img/project/dashboards/hotel-booking.webp" alt="Hotel booking demand dashboard (illustrative)" width="1280" height="720" loading="lazy"></div>
           <div class="proj-body"><span class="kicker">Data analysis</span><h4>Hotel booking demand</h4><p>Exploratory analysis of guests, seasonality and cancellations to show what matters for demand planning.</p><div class="chips"><span class="chip">Pandas</span><span class="chip">EDA</span></div></div>
         </a>
-        <a class="card proj reveal" href="https://github.com/mohmuz14">
+        <a data-cat="open" class="card proj tilt reveal" href="https://github.com/mohmuz14">
           <div class="proj-media" style="display:grid;place-items:center;background:linear-gradient(135deg,#0f1729,#13233a);"><i class="bx bxl-github" style="font-size:4.5rem;color:#86efac;"></i></div>
           <div class="proj-body"><span class="kicker">Open source</span><h4>More on GitHub</h4><p>Code, notebooks and experiments, including the projects above.</p><div class="chips"><span class="chip accent">github.com/mohmuz14</span></div></div>
         </a>
+      </div>
+      </div>
       </div>
     </div>
   </section>
@@ -229,6 +243,6 @@
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script src="assets/vendor/venobox/venobox.min.js"></script>
   <script src="assets/vendor/typed.js/typed.min.js"></script>
-  <script src="assets/js/portfolio.js?v=20261208162149"></script>
+  <script src="assets/js/portfolio.js?v=20261222170000"></script>
 </body>
 </html>

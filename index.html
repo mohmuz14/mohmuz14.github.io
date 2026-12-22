@@ -39,7 +39,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
   <link href="assets/vendor/venobox/venobox.min.css" rel="stylesheet">
-  <link href="assets/css/portfolio.css?v=20261208162149" rel="stylesheet">
+  <link href="assets/css/portfolio.css?v=20261222170000" rel="stylesheet">
   <script>document.documentElement.classList.add('js');</script>
 
   <script async src="https://www.googletagmanager.com/gtag/js?id=UA-169007209-3"></script>
@@ -66,8 +66,9 @@
     "hasCredential": [
       { "@type": "EducationalOccupationalCredential", "name": "Claude Certified Architect - Professional", "recognizedBy": { "@type": "Organization", "name": "Anthropic" }, "url": "https://www.credly.com/badges/71382cd5-4eca-4d52-8481-08dd1db836c5/public_url" },
       { "@type": "EducationalOccupationalCredential", "name": "AWS Certified Generative AI Developer - Professional", "recognizedBy": { "@type": "Organization", "name": "Amazon Web Services" }, "url": "https://www.credly.com/badges/23822367-af08-4988-9a24-15d491123f0f/public_url" },
+      { "@type": "EducationalOccupationalCredential", "name": "AWS Partner: Forward Deployed Engineer (FDE) - Advanced", "recognizedBy": { "@type": "Organization", "name": "Amazon Web Services" }, "url": "https://www.credly.com/badges/101ea5d9-4505-42d2-90fb-3b088bdaecb9/public_url" },
       { "@type": "EducationalOccupationalCredential", "name": "Claude Certified Developer - Foundations", "recognizedBy": { "@type": "Organization", "name": "Anthropic" }, "url": "https://www.credly.com/badges/dcc0e4b0-7256-476e-aa3f-b04f64113417/public_url" },
-      { "@type": "EducationalOccupationalCredential", "name": "Certified Partner Specialist - Gemini Enterprise Agent Development", "recognizedBy": { "@type": "Organization", "name": "Google Cloud" }, "url": "https://www.credly.com/badges/01ab0a8c-5d2c-4613-b80b-3ff6c8e1ae3d/public_url" },
+      { "@type": "EducationalOccupationalCredential", "name": "Certified Partner Specialist - Gemini Agent Development", "recognizedBy": { "@type": "Organization", "name": "Google Cloud" }, "url": "https://www.credly.com/badges/01ab0a8c-5d2c-4613-b80b-3ff6c8e1ae3d/public_url" },
       { "@type": "EducationalOccupationalCredential", "name": "Agentic AI Hackathon - Proficient", "recognizedBy": { "@type": "Organization", "name": "Microsoft" }, "url": "https://www.credly.com/badges/2de21240-ebac-4916-9606-ff5140e66663/public_url" }
     ],
     "sameAs": [
@@ -106,10 +107,12 @@
 
   <main id="main">
   <header class="hero" id="hero">
+    <canvas class="hero-net" id="heroNet" aria-hidden="true"></canvas>
     <div class="container">
       <div class="hero-grid">
         <div>
           <span class="status-pill"><span class="status-dot"></span> Lead AI/ML Engineer at Zensar Technologies</span>
+          <a class="new-pill" href="certifications.html"><b>New</b> AWS Forward Deployed Engineer &ndash; Advanced <i class="bx bx-right-arrow-alt"></i></a>
           <h1>Mohammed <span class="grad">Muzeeb Shaik</span></h1>
           <p class="hero-role">I'm <span class="typing"></span></p>
           <p class="hero-lead">
@@ -136,7 +139,7 @@
           </div>
           <div class="float-card one"><i class="bx bx-target-lock"></i><div><b>99%</b><span>document-extraction accuracy</span></div></div>
           <div class="float-card two"><i class="bx bx-network-chart"></i><div><b>100+</b><span>AI use cases governed</span></div></div>
-          <div class="float-card three"><i class="bx bx-award"></i><div><b>5+ certifications</b><span>Anthropic · AWS · Google · Microsoft</span></div></div>
+          <div class="float-card three"><i class="bx bx-award"></i><div><b>16 verified badges</b><span>Anthropic · AWS · Google · Microsoft</span></div></div>
         </div>
       </div>
 
@@ -144,7 +147,7 @@
         <div class="metric"><b data-count="7">7<em>+</em></b><span>years in software &amp; AI</span></div>
         <div class="metric"><b data-count="4">4<em>+</em></b><span>enterprise AI solutions in delivery</span></div>
         <div class="metric"><b data-count="96">96<em>%</em></b><span>chatbot response accuracy</span></div>
-        <div class="metric"><b data-count="1000">1000<em>+</em></b><span>GCP AI assets mapped</span></div>
+        <div class="metric"><b data-count="1000">1,000<em>+</em></b><span>GCP AI assets mapped</span></div>
       </div>
 
       <div class="logos reveal" aria-label="Organisations">
@@ -154,6 +157,10 @@
     </div>
   </header>
 
+  <div class="marquee" aria-label="Technologies I work with">
+    <div class="marquee-track"><ul><li>LangGraph</li><li>Model Context Protocol</li><li>GraphRAG</li><li>Google ADK</li><li>Vertex AI</li><li>Azure OpenAI</li><li>AWS</li><li>Gemini</li><li>Claude</li><li>Neo4j</li><li>FastAPI</li><li>BigQuery</li><li>Cloud Run</li><li>Arize Phoenix</li><li>React</li><li>Docker</li><li>Kubernetes</li><li>PyTorch</li></ul><ul aria-hidden="true"><li>LangGraph</li><li>Model Context Protocol</li><li>GraphRAG</li><li>Google ADK</li><li>Vertex AI</li><li>Azure OpenAI</li><li>AWS</li><li>Gemini</li><li>Claude</li><li>Neo4j</li><li>FastAPI</li><li>BigQuery</li><li>Cloud Run</li><li>Arize Phoenix</li><li>React</li><li>Docker</li><li>Kubernetes</li><li>PyTorch</li></ul></div>
+  </div>
+
   <section id="explore" class="alt">
     <div class="container">
       <div class="section-head reveal">
@@ -162,17 +169,44 @@
         <p>Each page goes deep on one part of my work.</p>
       </div>
       <div class="explore-grid">
-        <a class="card tile reveal" href="experience.html"><i class="bx bx-briefcase-alt-2"></i><h3>Experience</h3><p>7+ years across Zensar, AirAsia Ikhlas, Aurigo and DXC Technology.</p><span class="tile-go">View timeline <i class="bx bx-right-arrow-alt"></i></span></a>
-        <a class="card tile reveal" href="projects.html"><i class="bx bx-grid-alt"></i><h3>Projects</h3><p>5 production AI systems and 8 data-science projects, with case studies and a demo video.</p><span class="tile-go">See the work <i class="bx bx-right-arrow-alt"></i></span></a>
-        <a class="card tile reveal" href="certifications.html"><i class="bx bx-badge-check"></i><h3>Certifications</h3><p>5+ verified badges from Anthropic, AWS, Google Cloud and Microsoft.</p><span class="tile-go">Verify on Credly <i class="bx bx-right-arrow-alt"></i></span></a>
-        <a class="card tile reveal" href="skills.html"><i class="bx bx-chip"></i><h3>Skills</h3><p>Agents, RAG, LLMOps and cloud: the stack I use in production.</p><span class="tile-go">View toolkit <i class="bx bx-right-arrow-alt"></i></span></a>
-        <a class="card tile reveal" href="about.html"><i class="bx bx-user"></i><h3>About</h3><p>How I work, the awards I've won and where I studied.</p><span class="tile-go">Read more <i class="bx bx-right-arrow-alt"></i></span></a>
-        <a class="card tile reveal" href="contact.html"><i class="bx bx-envelope"></i><h3>Contact</h3><p>Open to Lead AI/ML, Forward Deployed Engineer and GenAI architecture roles.</p><span class="tile-go">Get in touch <i class="bx bx-right-arrow-alt"></i></span></a>
+        <a class="card tile tilt reveal" href="experience.html"><i class="bx bx-briefcase-alt-2"></i><h3>Experience</h3><p>7+ years across Zensar, AirAsia Ikhlas, Aurigo and DXC Technology.</p><span class="tile-go">View timeline <i class="bx bx-right-arrow-alt"></i></span></a>
+        <a class="card tile tilt reveal" href="projects.html"><i class="bx bx-grid-alt"></i><h3>Projects</h3><p>5 enterprise AI systems and 8 data-science projects, with case studies and a demo video.</p><span class="tile-go">See the work <i class="bx bx-right-arrow-alt"></i></span></a>
+        <a class="card tile tilt reveal" href="certifications.html"><i class="bx bx-badge-check"></i><h3>Certifications</h3><p>16 verified badges from Anthropic, AWS, Google Cloud and Microsoft.</p><span class="tile-go">Verify on Credly <i class="bx bx-right-arrow-alt"></i></span></a>
+        <a class="card tile tilt reveal" href="skills.html"><i class="bx bx-chip"></i><h3>Skills</h3><p>Agents, RAG, LLMOps and cloud: the stack I use in production.</p><span class="tile-go">View toolkit <i class="bx bx-right-arrow-alt"></i></span></a>
+        <a class="card tile tilt reveal" href="about.html"><i class="bx bx-user"></i><h3>About</h3><p>How I work, the awards I've won and where I studied.</p><span class="tile-go">Read more <i class="bx bx-right-arrow-alt"></i></span></a>
+        <a class="card tile tilt reveal" href="contact.html"><i class="bx bx-envelope"></i><h3>Contact</h3><p>Open to Lead AI/ML, Forward Deployed Engineer and GenAI architecture roles.</p><span class="tile-go">Get in touch <i class="bx bx-right-arrow-alt"></i></span></a>
       </div>
     </div>
   </section>
 
-  <section id="featured">
+  <section id="agentrun">
+    <div class="container run-grid">
+      <div class="run-copy reveal">
+        <span class="eyebrow">See it work</span>
+        <h2>Six agents. One human decision.</h2>
+        <p>This is how I build agentic systems: agents do the analysis, code does the arithmetic, and a person makes the call. Run the TransitPilot port-closure scenario and approve or reject the plan yourself.</p>
+        <a class="tile-go venobox" href="projects/transitpilot.html" data-vbtype="iframe">Watch the full demo <i class="bx bx-right-arrow-alt"></i></a>
+      </div>
+      <div class="card run reveal" id="agentRun">
+        <div class="run-bar"><span class="run-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="run-title">transitpilot / port-closure</span><button type="button" class="run-replay" id="runReplay"><i class="bx bx-revision"></i> Replay</button></div>
+        <ol class="run-steps">
+          <li><i class="bx bx-map-alt"></i><div><b class="run-name">Plan agent</b><p>Scope set: a 2-day port closure.</p></div><span class="run-state" aria-hidden="true"></span></li>
+          <li><i class="bx bx-broadcast"></i><div><b class="run-name">Signal agent</b><p>Port news, weather, earthquake and congestion feeds validated.</p></div><span class="run-state" aria-hidden="true"></span></li>
+          <li><i class="bx bx-search-alt"></i><div><b class="run-name">Exposure agent</b><p><b>34 shipments</b> affected.</p></div><span class="run-state" aria-hidden="true"></span></li>
+          <li><i class="bx bx-trending-down"></i><div><b class="run-name">Impact agent</b><p><b>$249,938</b> revenue at risk, 180 SKU stockouts forecast.</p></div><span class="run-state" aria-hidden="true"></span></li>
+          <li><i class="bx bx-git-compare"></i><div><b class="run-name">Mitigation agent</b><p>Options ranked by net profit. Best plan: spend $31,344, net <b>+$48,391</b>.</p></div><span class="run-state" aria-hidden="true"></span></li>
+          <li><i class="bx bx-message-square-detail"></i><div><b class="run-name">Comms agent</b><p>Carrier, supplier and buyer updates drafted. Nothing sent.</p></div><span class="run-state" aria-hidden="true"></span></li>
+        </ol>
+        <div class="run-gate" id="runGate">
+          <div><b><i class="bx bx-user-check"></i> Human approval</b><p id="runMsg" role="status">Nothing is booked until a person signs off.</p></div>
+          <div class="run-actions"><button type="button" class="btn btn-primary" data-run="approve">Approve plan</button><button type="button" class="btn btn-ghost" data-run="reject">Reject</button></div>
+        </div>
+        <p class="run-note">Scripted replay using figures from the hackathon demo data. No live model is called.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="featured" class="alt">
     <div class="container">
       <div class="section-head reveal row-head">
         <div>
@@ -182,15 +216,15 @@
         <a class="btn btn-ghost" href="projects.html">All projects <i class="bx bx-right-arrow-alt"></i></a>
       </div>
       <div class="mini-grid">
-        <a class="card mini reveal venobox" href="projects/transitpilot.html" data-vbtype="iframe" data-gall="home-projects">
+        <a class="card mini tilt reveal venobox" href="projects/transitpilot.html" data-vbtype="iframe" data-gall="home-projects">
           <div class="mini-media"><img src="assets/img/project/transitpilot/dependency-graph.webp" alt="TransitPilot dependency graph" width="1280" height="740" loading="lazy"><span class="play-badge"><i class="bx bx-play"></i> Demo video</span></div>
           <div class="mini-body"><span class="kicker">Hackathon · Supply chain</span><h3>TransitPilot</h3><p>Six AI agents and a human approval gate that price disruption recovery plans by net profit.</p><span class="tile-go">Watch demo <i class="bx bx-right-arrow-alt"></i></span></div>
         </a>
-        <a class="card mini reveal venobox" href="projects/thread.html" data-vbtype="iframe" data-gall="home-projects">
+        <a class="card mini tilt reveal venobox" href="projects/thread.html" data-vbtype="iframe" data-gall="home-projects">
           <div class="mini-media"><img class="dash-img" src="assets/img/project/dashboards/thread-registry.webp" alt="THREAD portfolio overview dashboard (illustrative)" width="1400" height="760" loading="lazy"><span class="ribbon">Flagship</span></div>
           <div class="mini-body"><span class="kicker">Zensar · AI governance</span><h3>THREAD</h3><p>AI registry tracking 100+ use cases, used by the CFO, CTO and 4+ teams to redirect AI spend.</p><span class="tile-go">Read case study <i class="bx bx-right-arrow-alt"></i></span></div>
         </a>
-        <a class="card mini reveal venobox" href="projects/agent-dependency-graph.html" data-vbtype="iframe" data-gall="home-projects">
+        <a class="card mini tilt reveal venobox" href="projects/agent-dependency-graph.html" data-vbtype="iframe" data-gall="home-projects">
           <div class="mini-media"><img class="dash-img" src="assets/img/project/dashboards/agentgraph-network.webp" alt="Agent dependency graph explorer (illustrative)" width="1400" height="860" loading="lazy"></div>
           <div class="mini-body"><span class="kicker">Zensar · GCP knowledge graph</span><h3>Agent dependency graph</h3><p>Reconciles 1,000+ GCP AI assets across four lenses for impact analysis and SPOF detection.</p><span class="tile-go">Read case study <i class="bx bx-right-arrow-alt"></i></span></div>
         </a>
@@ -198,7 +232,7 @@
     </div>
   </section>
 
-  <section id="snapshot" class="alt">
+  <section id="snapshot">
     <div class="container snapshot-grid">
       <div class="card snap reveal">
         <div class="snap-head"><h3>Career at a glance</h3><a href="experience.html">Full timeline <i class="bx bx-right-arrow-alt"></i></a></div>
@@ -212,13 +246,14 @@
       <div class="card snap reveal">
         <div class="snap-head"><h3>Verified credentials</h3><a href="certifications.html">All certifications <i class="bx bx-right-arrow-alt"></i></a></div>
         <a class="badge-strip" href="certifications.html" aria-label="View all certifications">
-            <img src="https://images.credly.com/images/7583afbc-4aab-4c7d-8af4-d9af72786ab3/linkedin_thumb_blob" alt="Claude Certified Architect - Professional badge" width="96" height="96" loading="lazy">
-            <img src="https://images.credly.com/images/52c6e5ac-9516-4944-a4df-e31b23c9bbf2/linkedin_thumb_blob" alt="AWS Certified Generative AI Developer - Professional badge" width="96" height="96" loading="lazy">
-            <img src="https://images.credly.com/images/f101c6ac-8a2d-4220-b381-70e3e6c364e3/linkedin_thumb_blob" alt="Claude Certified Developer - Foundations badge" width="96" height="96" loading="lazy">
-            <img src="https://images.credly.com/images/73e93208-0df3-435d-b58c-07c8ee6019d9/linkedin_thumb_blob" alt="Google Cloud Certified Partner Specialist - Gemini Enterprise Agent Development badge" width="96" height="96" loading="lazy">
-            <img src="https://images.credly.com/images/f60a9c9d-dcec-408f-ab03-fe345a2a2d57/linkedin_thumb_blob" alt="Microsoft Agentic AI Hackathon - Proficient badge" width="96" height="96" loading="lazy">
+            <img src="assets/img/badges/claude-architect.webp" alt="Claude Certified Architect - Professional badge" width="320" height="320" loading="lazy">
+            <img src="assets/img/badges/aws-genai-pro.webp" alt="AWS Certified Generative AI Developer - Professional badge" width="320" height="320" loading="lazy">
+            <img src="assets/img/badges/aws-fde.webp" alt="AWS Partner: Forward Deployed Engineer (FDE) - Advanced badge" width="320" height="320" loading="lazy">
+            <img src="assets/img/badges/claude-developer.webp" alt="Claude Certified Developer - Foundations badge" width="320" height="320" loading="lazy">
+            <img src="assets/img/badges/google-gemini-agent.webp" alt="Certified Partner Specialist - Gemini Agent Development (ADK) badge" width="320" height="320" loading="lazy">
+            <img src="assets/img/badges/ms-agentic.webp" alt="Agentic AI Hackathon - Proficient (Azure) badge" width="320" height="320" loading="lazy">
         </a>
-        <p class="snap-note"><b>5+</b> certifications from Anthropic, AWS, Google Cloud and Microsoft, each verifiable on Credly.</p>
+        <p class="snap-note"><b>16</b> badges from Anthropic, AWS, Google Cloud and Microsoft, each verifiable on Credly.</p>
       </div>
     </div>
   </section>
@@ -258,6 +293,6 @@
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script src="assets/vendor/venobox/venobox.min.js"></script>
   <script src="assets/vendor/typed.js/typed.min.js"></script>
-  <script src="assets/js/portfolio.js?v=20261208162149"></script>
+  <script src="assets/js/portfolio.js?v=20261222170000"></script>
 </body>
 </html>
