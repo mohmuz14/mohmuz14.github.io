@@ -715,9 +715,10 @@ html:not(.js) .run-replay, html:not(.js) .run-actions, html:not(.js) .filters { 
 
 .job-title small { font-family: var(--font); font-size: .82rem; font-weight: 500; color: var(--muted); letter-spacing: 0; }
 
-/* certifications: eight lead cards, certificates sized like badges */
-.badge-grid.lead { grid-template-columns: repeat(4, 1fr); }
+/* certifications: certificates sized like badges */
+.badge-grid.four { grid-template-columns: repeat(4, 1fr); }
+.badge-card.small .cert-thumb { max-width: 124px; }
 .cert-thumb { display: grid; place-items: center; width: 100%; max-width: 168px; aspect-ratio: 1 / 1; }
 .badge-card .cert-thumb .badge-img { width: 100%; height: auto; aspect-ratio: auto; border-radius: 6px; }
-@media (max-width: 991px) { .badge-grid.lead { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 991px) { .badge-grid.four { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 640px) { .cert-thumb { max-width: 130px; } }
