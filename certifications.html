@@ -39,7 +39,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
   <link href="assets/vendor/venobox/venobox.min.css" rel="stylesheet">
-  <link href="assets/css/portfolio.css?v=20261222190000" rel="stylesheet">
+  <link href="assets/css/portfolio.css?v=20261222200000" rel="stylesheet">
   <script>document.documentElement.classList.add('js');</script>
 
   <script async src="https://www.googletagmanager.com/gtag/js?id=UA-169007209-3"></script>
@@ -77,7 +77,7 @@
       <div class="section-head reveal">
         <span class="eyebrow">Certifications</span>
         <h1 class="page-title">Verified credentials</h1>
-        <p>GenAI, agents and cloud, tested by the companies that build them. Every badge links to its public Credly record.</p>
+        <p>GenAI, agents and cloud, tested by the companies that build them. Every badge links to its public record.</p>
         <div class="cert-stats">
           <div><b data-count="16">16</b><span>verified badges on Credly</span></div>
           <div><b data-count="5">5</b><span>AWS hands-on microcredentials</span></div>
@@ -86,23 +86,14 @@
         <a class="btn btn-ghost cert-cta" href="https://www.credly.com/users/mohammed-muzeeb-shaik"><i class="bx bx-badge-check"></i> View all badges on Credly</a>
       </div>
 
-      <div class="spot-grid">
-        <article class="card spot reveal">
-          <a class="spot-media venobox" href="assets/img/certification/zenspark-winner.webp" data-gall="certs" title="Winner, ZenSpark AI Hackathon 2026 · Zensar" aria-label="View the ZenSpark AI Hackathon 2026 winner certificate full size"><img src="assets/img/certification/zenspark-winner.webp" alt="ZenSpark AI Hackathon 2026 winner certificate" width="1600" height="1133"></a>
-          <div class="spot-body"><span class="tag award">Winner</span><h3>ZenSpark AI Hackathon 2026</h3><span class="spot-sub">Zensar · Team TransitPilot · Dec 2026</span><p>Won Zensar's company-wide agentic AI hackathon across all geographies.</p><a class="tile-go venobox" href="projects/transitpilot.html" data-vbtype="iframe">See the winning project <i class="bx bx-right-arrow-alt"></i></a></div>
-        </article>
-        <article class="card spot reveal">
-          <a class="spot-media venobox" href="assets/img/certification/neo4j-genai.webp" data-gall="certs" title="Neo4j &amp; Generative AI Certification · Neo4j GraphAcademy" aria-label="View the Neo4j and Generative AI Certification certificate full size"><img src="assets/img/certification/neo4j-genai.webp" alt="Neo4j and Generative AI Certification certificate" width="1568" height="801"></a>
-          <div class="spot-body"><span class="tag">New certificate</span><h3>Neo4j &amp; Generative AI Certification</h3><span class="spot-sub">Neo4j GraphAcademy · Dec 2026</span><p>Knowledge graphs with generative AI, the foundation of my GraphRAG work.</p><a class="tile-go" href="https://graphacademy.neo4j.com/c/963110ab-9917-477b-b52c-399600b4a710">Verify certificate <i class="bx bx-right-arrow-alt"></i></a></div>
-        </article>
-      </div>
-
       <div class="filters" role="group" aria-label="Filter badges by issuer" data-filter="#badgeSet">
-        <button type="button" data-f="all" aria-pressed="true">All <span>16</span></button>
+        <button type="button" data-f="all" aria-pressed="true">All <span>18</span></button>
         <button type="button" data-f="aws" aria-pressed="false">AWS <span>9</span></button>
         <button type="button" data-f="anthropic" aria-pressed="false">Anthropic <span>2</span></button>
         <button type="button" data-f="google" aria-pressed="false">Google Cloud <span>4</span></button>
         <button type="button" data-f="microsoft" aria-pressed="false">Microsoft <span>1</span></button>
+        <button type="button" data-f="neo4j" aria-pressed="false">Neo4j <span>1</span></button>
+        <button type="button" data-f="zensar" aria-pressed="false">Zensar <span>1</span></button>
       </div>
       <div id="badgeSet">
       <div class="filter-group">
@@ -125,6 +116,12 @@
           <span class="issuer">Amazon Web Services</span><span class="date">Issued Dec 2026</span>
           <a class="verify" href="https://www.credly.com/badges/101ea5d9-4505-42d2-90fb-3b088bdaecb9/public_url" aria-label="Verify AWS Partner: Forward Deployed Engineer (FDE) - Advanced on Credly"><i class="bx bx-check-shield"></i> Verify on Credly</a>
         </div>
+        <div class="card badge-card tilt reveal" data-cat="zensar"><span class="new-tag">New</span>
+          <a class="cert-thumb venobox" href="assets/img/certification/zenspark-winner.webp" data-gall="certs" title="ZenSpark AI Hackathon 2026 winner" aria-label="View the ZenSpark AI Hackathon 2026 winner certificate full size"><img class="badge-img" src="assets/img/certification/zenspark-winner.webp" alt="ZenSpark AI Hackathon 2026 winner certificate" width="1600" height="1133" loading="lazy"></a>
+          <h4>Winner &ndash; ZenSpark AI Hackathon 2026</h4>
+          <span class="issuer">Zensar</span><span class="date">Issued Dec 2026</span>
+          <a class="verify venobox" href="assets/img/certification/zenspark-winner.webp" aria-label="View the ZenSpark winner certificate"><i class="bx bx-show"></i> View certificate</a>
+        </div>
         <div class="card badge-card tilt reveal" data-cat="anthropic">
           <img class="badge-img" src="assets/img/badges/claude-developer.webp" alt="Claude Certified Developer - Foundations badge" width="320" height="320" loading="lazy">
           <h4>Claude Certified Developer &ndash; Foundations</h4>
@@ -142,6 +139,12 @@
           <h4>Agentic AI Hackathon &ndash; Proficient (Azure)</h4>
           <span class="issuer">Microsoft</span><span class="date">Issued Nov 2026</span>
           <a class="verify" href="https://www.credly.com/badges/2de21240-ebac-4916-9606-ff5140e66663/public_url" aria-label="Verify Agentic AI Hackathon - Proficient (Azure) on Credly"><i class="bx bx-check-shield"></i> Verify on Credly</a>
+        </div>
+        <div class="card badge-card tilt reveal" data-cat="neo4j"><span class="new-tag">New</span>
+          <a class="cert-thumb venobox" href="assets/img/certification/neo4j-genai.webp" data-gall="certs" title="Neo4j and Generative AI Certification" aria-label="View the Neo4j and Generative AI Certification certificate full size"><img class="badge-img" src="assets/img/certification/neo4j-genai.webp" alt="Neo4j and Generative AI Certification certificate" width="1568" height="801" loading="lazy"></a>
+          <h4>Neo4j &amp; Generative AI Certification</h4>
+          <span class="issuer">Neo4j GraphAcademy</span><span class="date">Issued Dec 2026</span>
+          <a class="verify" href="https://graphacademy.neo4j.com/c/963110ab-9917-477b-b52c-399600b4a710" aria-label="Verify the Neo4j certification"><i class="bx bx-check-shield"></i> Verify on Neo4j</a>
         </div>
       </div>
       </div>
@@ -287,6 +290,6 @@
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script src="assets/vendor/venobox/venobox.min.js"></script>
   <script src="assets/vendor/typed.js/typed.min.js"></script>
-  <script src="assets/js/portfolio.js?v=20261222190000"></script>
+  <script src="assets/js/portfolio.js?v=20261222200000"></script>
 </body>
 </html>
