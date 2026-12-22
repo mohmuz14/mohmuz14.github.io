@@ -712,3 +712,5 @@ html:not(.js) .run-replay, html:not(.js) .run-actions, html:not(.js) .filters { 
   .marquee-track { flex-wrap: wrap; width: auto; } .marquee ul { flex-wrap: wrap; justify-content: center; } .marquee ul[aria-hidden] { display: none; }
   .js .card.tilt.reveal.in:hover { transform: none; }
 }
+
+.job-title small { font-family: var(--font); font-size: .82rem; font-weight: 500; color: var(--muted); letter-spacing: 0; }
