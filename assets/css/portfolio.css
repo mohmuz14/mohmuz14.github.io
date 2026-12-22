@@ -175,8 +175,8 @@ section.alt { background: var(--bg-2); border-top: 1px solid var(--line); border
 .metric span { color: var(--muted); font-size: .86rem; }
 
 .logos { margin-top: 34px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 34px; color: var(--muted); font-size: .84rem; position: relative; }
-.logos strong { font-family: var(--display); color: #64748b; font-size: 1.02rem; font-weight: 700; letter-spacing: .02em; }
-.logos .lbl { font-size: .74rem; letter-spacing: .14em; text-transform: uppercase; color: #64748b; }
+.logos strong { font-family: var(--display); color: #8593a8; font-size: 1.02rem; font-weight: 700; letter-spacing: .02em; }
+.logos .lbl { font-size: .74rem; letter-spacing: .14em; text-transform: uppercase; color: #8593a8; }
 
 /* ---------- about ---------- */
 .about-grid { display: grid; grid-template-columns: 1.35fr .9fr; gap: 40px; align-items: start; }
@@ -716,9 +716,44 @@ html:not(.js) .run-replay, html:not(.js) .run-actions, html:not(.js) .filters { 
 .job-title small { font-family: var(--font); font-size: .82rem; font-weight: 500; color: var(--muted); letter-spacing: 0; }
 
 /* certifications: certificates sized like badges */
-.badge-grid.four { grid-template-columns: repeat(4, 1fr); }
 .badge-card.small .cert-thumb { max-width: 124px; }
 .cert-thumb { display: grid; place-items: center; width: 100%; max-width: 168px; aspect-ratio: 1 / 1; }
 .badge-card .cert-thumb .badge-img { width: 100%; height: auto; aspect-ratio: auto; border-radius: 6px; }
-@media (max-width: 991px) { .badge-grid.four { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 640px) { .cert-thumb { max-width: 130px; } }
+@media (min-width: 768px) { .badge-grid.three { grid-template-columns: repeat(3, 1fr); } }
+/* landscape certificate: same height as the badges beside it, readable width */
+.badge-card.small .cert-thumb.wide { max-width: 243px; aspect-ratio: auto; min-height: 124px; }
+.badge-card .cert-thumb.wide .badge-img { max-width: none; }
+
+/* =========================================================
+   Final polish: framed screenshots, accent tints, FDE flow
+   ========================================================= */
+/* project screenshots shown whole, framed on a soft backdrop */
+.feature-media { display: grid; place-items: center; padding: 26px; background: radial-gradient(420px 260px at 25% 15%, rgba(34,197,94,.14), transparent 70%), radial-gradient(420px 260px at 85% 90%, rgba(56,189,248,.10), transparent 70%), var(--surface-2); }
+a.feature-media { display: grid; }
+.feature-media img, .feature-media img.dash-img { position: static; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line-strong); box-shadow: 0 24px 50px -24px rgba(0,0,0,.9); }
+.feature:hover .feature-media img { transform: scale(1.025); }
+
+/* accent tints so card groups are easier to scan */
+.tile:nth-child(3n+2), .comp:nth-child(4n+2), .fde-flow li:nth-child(2) { --tint: 56,189,248; }
+.tile:nth-child(3n), .comp:nth-child(4n+3), .fde-flow li:nth-child(3) { --tint: 167,139,250; }
+.comp:nth-child(4n), .fde-flow li:nth-child(4) { --tint: 251,191,36; }
+.tile > i, .comp i, .fde-flow i { color: rgb(var(--tint, 34,197,94)); background: rgba(var(--tint, 34,197,94), .12); }
+
+/* forward deployed way of working */
+.fde-head { margin-top: 60px; }
+.fde-flow { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; position: relative; }
+.fde-flow li { padding: 22px; position: relative; }
+.fde-flow i { font-size: 1.5rem; width: 46px; height: 46px; border-radius: 12px; display: grid; place-items: center; margin-bottom: 14px; }
+.fde-flow h4 { font-size: 1.02rem; margin-bottom: 6px; }
+.fde-flow p { color: var(--muted); font-size: .9rem; line-height: 1.55; }
+.fde-flow + .sub-head { margin-top: 54px; }
+.sub-head + .competencies { margin-top: 0; }
+
+/* light sweep on the main buttons */
+.btn-primary { position: relative; overflow: hidden; }
+.btn-primary::after { content: ""; position: absolute; top: 0; bottom: 0; left: -60%; width: 40%; background: linear-gradient(100deg, transparent, rgba(255,255,255,.45), transparent); transform: skewX(-18deg); pointer-events: none; }
+.btn-primary:hover::after { left: 130%; transition: left .6s ease; }
+
+@media (max-width: 1100px) { .fde-flow { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 991px) { .feature-media { aspect-ratio: auto; padding: 54px 18px 18px; } }
+@media (max-width: 640px) { .fde-flow { grid-template-columns: 1fr; } .sub-head { flex-wrap: wrap; gap: 2px 12px; } }
